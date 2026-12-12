@@ -1,0 +1,8 @@
+IO_LOC "i_clk" 52;
+IO_PORT "i_clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC "i_switch_1" 4; 
+IO_PORT "i_switch_1" IO_TYPE=LVCMOS18;
+
+IO_LOC "o_led_1" 10;
+IO_PORT "o_led_1" IO_TYPE=LVCMOS18 DRIVE=8;

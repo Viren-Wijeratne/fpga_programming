@@ -1,0 +1,5 @@
+- Blinky
+- Play music
+- UART TX (check if SPI or I2C is harder, do the hard one)
+- VGA video output
+- Ethernet

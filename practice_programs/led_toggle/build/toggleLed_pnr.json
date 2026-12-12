@@ -1,0 +1,384 @@
+{
+  "creator": "Next Generation Place and Route (Version nextpnr-0.11.1-144-g2b232794)",
+  "modules": {
+    "top": {
+      "settings": {
+        "route": "00000000000000000000000000000001",
+        "router/tmg_ripup": "0 ",
+        "router1/useEstimate": "1 ",
+        "router1/fullCleanupReroute": "1 ",
+        "router1/cleanupReroute": "1 ",
+        "router1/maxIterCnt": "200",
+        "place": "00000000000000000000000000000001",
+        "placer1/startTemp": "1.000000",
+        "placer1/minBelsForGridPick": "64",
+        "placer1/netShareWeight": "0.000000",
+        "placer1/constraintWeight": "10.000000",
+        "placerHeap/cellPlacementTimeout": "8",
+        "placerHeap/noCtrlSet": "0 ",
+        "placerHeap/netShareWeight": "0.000000",
+        "placerHeap/parallelRefine": "0 ",
+        "pack": "00000000000000000000000000000001",
+        "synth": "00000000000000000000000000000001",
+        "placerHeap/timingWeight": "10 ",
+        "placerHeap/criticalityExponent": "2",
+        "placerHeap/beta": "0.900000",
+        "placerHeap/alpha": "0.100000",
+        "seed": "0011000101000001010110010010011001010011010110001001011110010011",
+        "arch.type": " ",
+        "arch.name": "himbaechel",
+        "router": "default",
+        "placer": "heap",
+        "auto_freq": "00000000000000000000000000000000",
+        "timing_driven": "00000000000000000000000000000001",
+        "target_freq": "27000000.000000",
+        "cst.filename": "toggleLed.cst",
+        "packer.partno": "GW1NR-LV9QN88PC6/I5",
+        "packer.chipdb": "GW1N-9C",
+        "packer.arch": "himbaechel/gowin"
+      },
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "toggleLed.v:2.1-18.10"
+      },
+      "ports": {
+        "o_led_1": {
+          "direction": "output",
+          "bits": [ 7730 ]
+        },
+        "i_switch_1": {
+          "direction": "input",
+          "bits": [ 7729 ]
+        },
+        "i_clk": {
+          "direction": "input",
+          "bits": [ 7728 ]
+        }
+      },
+      "cells": {
+        "r_switch_1_DFF_Q_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X2Y13/LUT0"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 7780 ],
+            "I3": [ 7736 ]
+          }
+        },
+        "GSR": {
+          "hide_name": 0,
+          "type": "GSR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/GSR"
+          },
+          "port_directions": {
+            "GSRI": "input"
+          },
+          "connections": {
+            "GSRI": [ 7761 ]
+          }
+        },
+        "$PACKER_VCC_DRV": {
+          "hide_name": 1,
+          "type": "GOWIN_VCC",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/VCC"
+          },
+          "port_directions": {
+            "V": "output"
+          },
+          "connections": {
+            "V": [ 7761 ]
+          }
+        },
+        "$PACKER_GND_DRV": {
+          "hide_name": 1,
+          "type": "GOWIN_GND",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/GND"
+          },
+          "port_directions": {
+            "G": "output"
+          },
+          "connections": {
+            "G": [ 7762 ]
+          }
+        },
+        "r_switch_1_DFF_Q": {
+          "hide_name": 0,
+          "type": "DFF",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y13/DFF0",
+            "src": "toggleLed.v:10.1-16.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:13.6-13.47",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "Q": [ 7745 ],
+            "D": [ 7780 ],
+            "CLK": [ 7733 ]
+          }
+        },
+        "r_led_1_DFFE_Q_D_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "01"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y13/LUT0",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:135.23-136.15",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [ 7738 ],
+            "F": [ 7741 ]
+          }
+        },
+        "r_led_1_DFFE_Q_CE_LUT2_F": {
+          "hide_name": 0,
+          "type": "LUT2",
+          "parameters": {
+            "INIT": "0010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y13/LUT7",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:139.23-140.26",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I1": [ 7736 ],
+            "I0": [ 7745 ],
+            "F": [ 7740 ]
+          }
+        },
+        "r_led_1_DFFE_Q": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y13/DFF0",
+            "src": "toggleLed.v:10.1-16.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "Q": "output",
+            "D": "input",
+            "CLK": "input",
+            "CE": "input"
+          },
+          "connections": {
+            "Q": [ 7738 ],
+            "D": [ 7741 ],
+            "CLK": [ 7733 ],
+            "CE": [ 7740 ]
+          }
+        },
+        "o_led_1_OBUF_O": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y14/IOBA",
+            "src": "toggleLed.v:5.12-5.19",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7730 ],
+            "I": [ 7738 ]
+          }
+        },
+        "i_switch_1_IBUF_I": {
+          "hide_name": 0,
+          "type": "IBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y4/IOBA",
+            "src": "toggleLed.v:4.11-4.21",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7736 ],
+            "I": [ 7729 ]
+          }
+        },
+        "i_clk_IBUF_I": {
+          "hide_name": 0,
+          "type": "IBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X46Y16/IOBA",
+            "src": "toggleLed.v:3.11-3.16",
+            "&IO_TYPE=LVCMOS33": "00000000000000000000000000000001",
+            "&PULL_MODE=UP": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7733 ],
+            "I": [ 7728 ]
+          }
+        }
+      },
+      "netnames": {
+        "r_switch_1_DFF_Q$conn$D": {
+          "hide_name": 0,
+          "bits": [ 7780 ] ,
+          "attributes": {
+            "ROUTING": "X2Y13/F0;;1;X2Y13/XD0;X2Y13/XD0/F0;1"
+          }
+        },
+        "$PACKER_GND": {
+          "hide_name": 1,
+          "bits": [ 7762 ] ,
+          "attributes": {
+            "ROUTING": " "
+          }
+        },
+        "$PACKER_VCC": {
+          "hide_name": 1,
+          "bits": [ 7761 ] ,
+          "attributes": {
+            "ROUTING": "X0Y0/C4;X0Y0/C4/N221;1;X0Y1/N220;X0Y1/N220/VCC;1;X0Y1/VCC;;1"
+          }
+        },
+        "i_switch_1_IBUF_I_O[0]": {
+          "hide_name": 0,
+          "bits": [ 7745 ] ,
+          "attributes": {
+            "ROUTING": "X2Y13/Q0;;1;X2Y13/W130;X2Y13/W130/Q0;1;X1Y13/A7;X1Y13/A7/W131;1",
+            "src": "toggleLed.v:8.5-8.15",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "r_led_1_DFFE_Q_D": {
+          "hide_name": 0,
+          "bits": [ 7741 ] ,
+          "attributes": {
+            "ROUTING": "X1Y13/F0;;1;X1Y13/XD0;X1Y13/XD0/F0;1"
+          }
+        },
+        "r_led_1_DFFE_Q_CE": {
+          "hide_name": 0,
+          "bits": [ 7740 ] ,
+          "attributes": {
+            "ROUTING": "X1Y13/F7;;1;X1Y13/X08;X1Y13/X08/F7;1;X1Y13/CE0;X1Y13/CE0/X08;1"
+          }
+        },
+        "o_led_1": {
+          "hide_name": 0,
+          "bits": [ 7730 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "toggleLed.v:5.12-5.19"
+          }
+        },
+        "r_led_1": {
+          "hide_name": 0,
+          "bits": [ 7738 ] ,
+          "attributes": {
+            "ROUTING": "X1Y13/SN10;X1Y13/SN10/Q0;1;X1Y14/W250;X1Y14/W250/S111;1;X0Y14/A0;X0Y14/A0/W251;1;X1Y13/Q0;;1;X1Y13/X01;X1Y13/X01/Q0;1;X1Y13/A0;X1Y13/A0/X01;1",
+            "src": "toggleLed.v:7.5-7.12"
+          }
+        },
+        "i_switch_1_IBUF_I_O[1]": {
+          "hide_name": 0,
+          "bits": [ 7736 ] ,
+          "attributes": {
+            "ROUTING": "X1Y13/E250;X1Y13/E250/S251;1;X2Y13/X08;X2Y13/X08/E251;1;X2Y13/D0;X2Y13/D0/X08;1;X0Y4/F6;;1;X0Y4/S830;X0Y4/S830/F6;1;X0Y12/W250;X0Y12/W250/S838;1;X1Y12/S250;X1Y12/S250/E252;1;X1Y13/B7;X1Y13/B7/S251;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "i_switch_1": {
+          "hide_name": 0,
+          "bits": [ 7729 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "toggleLed.v:4.11-4.21"
+          }
+        },
+        "i_clk_IBUF_I_O": {
+          "hide_name": 0,
+          "bits": [ 7733 ] ,
+          "attributes": {
+            "ROUTING": "X2Y13/CLK0;X2Y13/CLK0/GB00;5;X27Y9/SPINE16;X27Y9/SPINE16/PCLKR1;5;X3Y10/GT00;X3Y19/GT00/SPINE16;5;X0Y13/GB00;X3Y13/GBO0/GT00;5;X1Y13/CLK0;X1Y13/CLK0/GB00;5;X46Y16/F6;;5"
+          }
+        },
+        "i_clk": {
+          "hide_name": 0,
+          "bits": [ 7728 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "toggleLed.v:3.11-3.16"
+          }
+        }
+      }
+    }
+  }
+}
