@@ -1,5 +1,6 @@
 - Blinky
 - Play music
 - UART TX (check if SPI or I2C is harder, do the hard one)
+- USB 2.0 to UART converter
 - VGA video output
 - Ethernet
