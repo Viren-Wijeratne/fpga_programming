@@ -1,0 +1,458 @@
+{
+  "creator": "Next Generation Place and Route (Version nextpnr-0.11.1-144-g2b232794)",
+  "modules": {
+    "top": {
+      "settings": {
+        "route": "00000000000000000000000000000001",
+        "router/tmg_ripup": "0 ",
+        "router1/useEstimate": "1 ",
+        "router1/fullCleanupReroute": "1 ",
+        "router1/cleanupReroute": "1 ",
+        "router1/maxIterCnt": "200",
+        "place": "00000000000000000000000000000001",
+        "placer1/startTemp": "1.000000",
+        "placer1/minBelsForGridPick": "64",
+        "placer1/netShareWeight": "0.000000",
+        "placer1/constraintWeight": "10.000000",
+        "placerHeap/cellPlacementTimeout": "8",
+        "placerHeap/noCtrlSet": "0 ",
+        "placerHeap/netShareWeight": "0.000000",
+        "placerHeap/parallelRefine": "0 ",
+        "pack": "00000000000000000000000000000001",
+        "synth": "00000000000000000000000000000001",
+        "placerHeap/timingWeight": "10 ",
+        "placerHeap/criticalityExponent": "2",
+        "placerHeap/beta": "0.900000",
+        "placerHeap/alpha": "0.100000",
+        "seed": "0011000101000001010110010010011001010011010110001001011110010011",
+        "arch.type": " ",
+        "arch.name": "himbaechel",
+        "router": "default",
+        "placer": "heap",
+        "auto_freq": "00000000000000000000000000000000",
+        "timing_driven": "00000000000000000000000000000001",
+        "target_freq": "27000000.000000",
+        "cst.filename": "subtract_numbers.cst",
+        "packer.partno": "GW1NR-LV9QN88PC6/I5",
+        "packer.chipdb": "GW1N-9C",
+        "packer.arch": "himbaechel/gowin"
+      },
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "subtract_numbers.v:4.1-36.10"
+      },
+      "ports": {
+        "led": {
+          "direction": "output",
+          "bits": [ 7751, 7749, 7747, 7745, 7741, 7738 ]
+        },
+        "btn2": {
+          "direction": "input",
+          "bits": [ 7728 ]
+        },
+        "btn1": {
+          "direction": "input",
+          "bits": [ 7727 ]
+        }
+      },
+      "cells": {
+        "GSR": {
+          "hide_name": 0,
+          "type": "GSR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/GSR"
+          },
+          "port_directions": {
+            "GSRI": "input"
+          },
+          "connections": {
+            "GSRI": [ 7764 ]
+          }
+        },
+        "$PACKER_GND_DRV": {
+          "hide_name": 1,
+          "type": "GOWIN_GND",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/GND"
+          },
+          "port_directions": {
+            "G": "output"
+          },
+          "connections": {
+            "G": [ 7765 ]
+          }
+        },
+        "$PACKER_VCC_DRV": {
+          "hide_name": 1,
+          "type": "GOWIN_VCC",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/VCC"
+          },
+          "port_directions": {
+            "V": "output"
+          },
+          "connections": {
+            "V": [ 7764 ]
+          }
+        },
+        "led_OBUF_O_I_LUT2_F": {
+          "hide_name": 0,
+          "type": "LUT2",
+          "parameters": {
+            "INIT": "1001"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y19/LUT1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:139.23-140.26",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I1": [ 7732 ],
+            "I0": [ 7735 ],
+            "F": [ 7737 ]
+          }
+        },
+        "led_OBUF_O_5": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y14/IOBA",
+            "src": "subtract_numbers.v:7.27-7.30",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7751 ],
+            "I": [ 7732 ]
+          }
+        },
+        "led_OBUF_O_4": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y15/IOBB",
+            "src": "subtract_numbers.v:7.27-7.30",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7749 ],
+            "I": [ 7735 ]
+          }
+        },
+        "led_OBUF_O_3": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y20/IOBB",
+            "src": "subtract_numbers.v:7.27-7.30",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7747 ],
+            "I": [ 7732 ]
+          }
+        },
+        "led_OBUF_O_2": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y21/IOBB",
+            "src": "subtract_numbers.v:7.27-7.30",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7745 ],
+            "I": [ 7737 ]
+          }
+        },
+        "led_OBUF_O_1_I_LUT2_F": {
+          "hide_name": 0,
+          "type": "LUT2",
+          "parameters": {
+            "INIT": "1110"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y19/LUT3",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:139.23-140.26",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I1": [ 7732 ],
+            "I0": [ 7735 ],
+            "F": [ 7740 ]
+          }
+        },
+        "led_OBUF_O_1": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y24/IOBB",
+            "src": "subtract_numbers.v:7.27-7.30",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7741 ],
+            "I": [ 7740 ]
+          }
+        },
+        "led_OBUF_O": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y25/IOBB",
+            "src": "subtract_numbers.v:7.27-7.30",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7738 ],
+            "I": [ 7737 ]
+          }
+        },
+        "btn2_IBUF_I_O_IBUF_O": {
+          "hide_name": 0,
+          "type": "IBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y4/IOBA",
+            "src": "subtract_numbers.v:5.20-5.24",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7735 ],
+            "I": [ 7727 ]
+          }
+        },
+        "btn2_IBUF_I": {
+          "hide_name": 0,
+          "type": "IBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X1Y0/IOBA",
+            "src": "subtract_numbers.v:6.20-6.24",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7732 ],
+            "I": [ 7728 ]
+          }
+        }
+      },
+      "netnames": {
+        "$PACKER_GND": {
+          "hide_name": 1,
+          "bits": [ 7765 ] ,
+          "attributes": {
+            "ROUTING": " "
+          }
+        },
+        "$PACKER_VCC": {
+          "hide_name": 1,
+          "bits": [ 7764 ] ,
+          "attributes": {
+            "ROUTING": "X0Y0/C4;X0Y0/C4/E241;1;X0Y0/W240;X0Y0/W240/VCC;1;X0Y0/VCC;;1"
+          }
+        },
+        "led[0]": {
+          "hide_name": 0,
+          "bits": [ 7751 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "subtract_numbers.v:7.27-7.30"
+          }
+        },
+        "led[1]": {
+          "hide_name": 0,
+          "bits": [ 7749 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "subtract_numbers.v:7.27-7.30"
+          }
+        },
+        "led[2]": {
+          "hide_name": 0,
+          "bits": [ 7747 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "subtract_numbers.v:7.27-7.30"
+          }
+        },
+        "led[3]": {
+          "hide_name": 0,
+          "bits": [ 7745 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "subtract_numbers.v:7.27-7.30"
+          }
+        },
+        "led[4]": {
+          "hide_name": 0,
+          "bits": [ 7741 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "subtract_numbers.v:7.27-7.30"
+          }
+        },
+        "led_OBUF_O_1_I": {
+          "hide_name": 0,
+          "bits": [ 7740 ] ,
+          "attributes": {
+            "ROUTING": "X1Y19/F3;;1;X1Y19/S800;X1Y19/S800/F3;1;X1Y23/W200;X1Y23/W200/S804;1;X0Y23/S200;X0Y23/S200/W201;1;X0Y24/D1;X0Y24/D1/S201;1"
+          }
+        },
+        "led[5]": {
+          "hide_name": 0,
+          "bits": [ 7738 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "subtract_numbers.v:7.27-7.30"
+          }
+        },
+        "led_OBUF_O_I": {
+          "hide_name": 0,
+          "bits": [ 7737 ] ,
+          "attributes": {
+            "ROUTING": "X1Y19/EW20;X1Y19/EW20/F1;1;X0Y19/S220;X0Y19/S220/W121;1;X0Y21/D1;X0Y21/D1/S222;1;X1Y19/F1;;1;X1Y19/S810;X1Y19/S810/F1;1;X1Y27/N220;X1Y27/N220/S818;1;X1Y25/W220;X1Y25/W220/N222;1;X0Y25/D1;X0Y25/D1/W221;1"
+          }
+        },
+        "btn2_IBUF_I_O[0]": {
+          "hide_name": 0,
+          "bits": [ 7735 ] ,
+          "attributes": {
+            "ROUTING": "X0Y12/S100;X0Y12/S100/S838;1;X0Y13/S200;X0Y13/S200/S101;1;X0Y15/D1;X0Y15/D1/S202;1;X1Y19/A1;X1Y19/A1/E271;1;X0Y4/F6;;1;X0Y4/S830;X0Y4/S830/F6;1;X0Y12/S830;X0Y12/S830/S838;1;X0Y20/N130;X0Y20/N130/S838;1;X0Y19/E270;X0Y19/E270/N131;1;X1Y19/A3;X1Y19/A3/E271;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn1": {
+          "hide_name": 0,
+          "bits": [ 7727 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "subtract_numbers.v:5.20-5.24"
+          }
+        },
+        "btn2_IBUF_I_O[1]": {
+          "hide_name": 0,
+          "bits": [ 7732 ] ,
+          "attributes": {
+            "ROUTING": "X1Y19/B3;X1Y19/B3/S231;1;X1Y20/W230;X1Y20/W230/S232;1;X0Y20/X06;X0Y20/X06/W231;1;X0Y20/D1;X0Y20/D1/X06;1;X1Y16/N230;X1Y16/N230/S808;1;X1Y14/W230;X1Y14/W230/N232;1;X0Y14/X02;X0Y14/X02/W231;1;X0Y14/A0;X0Y14/A0/X02;1;X1Y0/F6;;1;X1Y0/S830;X1Y0/S830/F6;1;X1Y8/S800;X1Y8/S800/S838;1;X1Y16/S230;X1Y16/S230/S808;1;X1Y18/S230;X1Y18/S230/S232;1;X1Y19/B1;X1Y19/B1/S231;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn2": {
+          "hide_name": 0,
+          "bits": [ 7728 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "subtract_numbers.v:6.20-6.24"
+          }
+        }
+      }
+    }
+  }
+}

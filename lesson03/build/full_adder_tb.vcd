@@ -1,0 +1,106 @@
+$date
+	Tue Dec 15 13:01:53 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module full_adder_tb $end
+$var wire 1 ! sum $end
+$var wire 1 " carry_out $end
+$var reg 1 # a $end
+$var reg 1 $ b $end
+$var reg 1 % carry_in $end
+$var reg 2 & expected [1:0] $end
+$var integer 32 ' errors [31:0] $end
+$var integer 32 ( i [31:0] $end
+$scope module dut $end
+$var wire 1 # a $end
+$var wire 1 $ b $end
+$var wire 1 % carry_in $end
+$var wire 1 " carry_out $end
+$var wire 1 ) sum_ab $end
+$var wire 1 ! sum $end
+$var wire 1 * carry_extra $end
+$var wire 1 + carry_ab $end
+$scope module first $end
+$var wire 1 # a $end
+$var wire 1 $ b $end
+$var wire 1 + carry $end
+$var wire 1 ) sum $end
+$upscope $end
+$scope module second $end
+$var wire 1 ) a $end
+$var wire 1 % b $end
+$var wire 1 * carry $end
+$var wire 1 ! sum $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0+
+0*
+0)
+b0 (
+b0 '
+b0 &
+0%
+0$
+0#
+0"
+0!
+$end
+#10
+1!
+b1 &
+1%
+b1 (
+#20
+1)
+0%
+1$
+b10 (
+#30
+1"
+0!
+1*
+b10 &
+1%
+b11 (
+#40
+0"
+1!
+0*
+b1 &
+0%
+0$
+1#
+b100 (
+#50
+1"
+0!
+1*
+b10 &
+1%
+b101 (
+#60
+0*
+0)
+1+
+0%
+1$
+b110 (
+#70
+1!
+b11 &
+1%
+b111 (
+#80
+b1000 (

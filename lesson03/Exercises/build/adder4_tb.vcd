@@ -1,0 +1,315 @@
+$date
+	Wed Dec 16 13:06:54 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module adder4_tb $end
+$var wire 4 ! sum [3:0] $end
+$var wire 5 " result [4:0] $end
+$var wire 1 # carry_out $end
+$var reg 4 $ a [3:0] $end
+$var reg 4 % b [3:0] $end
+$var reg 1 & carry_in $end
+$var integer 32 ' carry [31:0] $end
+$var integer 32 ( checked [31:0] $end
+$var integer 32 ) errors [31:0] $end
+$var integer 32 * first [31:0] $end
+$var integer 32 + second [31:0] $end
+$scope module dut $end
+$var wire 4 , a [3:0] $end
+$var wire 4 - b [3:0] $end
+$var wire 1 & carry_in $end
+$var wire 4 . sum [3:0] $end
+$var wire 1 # carry_out $end
+$var wire 3 / carry [3:1] $end
+$scope module column0 $end
+$var wire 1 0 a $end
+$var wire 1 1 b $end
+$var wire 1 & carry_in $end
+$var wire 1 2 carry_out $end
+$var wire 1 3 sum_ab $end
+$var wire 1 4 sum $end
+$var wire 1 5 carry_extra $end
+$var wire 1 6 carry_ab $end
+$scope module first $end
+$var wire 1 0 a $end
+$var wire 1 1 b $end
+$var wire 1 6 carry $end
+$var wire 1 3 sum $end
+$upscope $end
+$scope module second $end
+$var wire 1 3 a $end
+$var wire 1 & b $end
+$var wire 1 5 carry $end
+$var wire 1 4 sum $end
+$upscope $end
+$upscope $end
+$scope module column1 $end
+$var wire 1 7 a $end
+$var wire 1 8 b $end
+$var wire 1 9 carry_in $end
+$var wire 1 : carry_out $end
+$var wire 1 ; sum_ab $end
+$var wire 1 < sum $end
+$var wire 1 = carry_extra $end
+$var wire 1 > carry_ab $end
+$scope module first $end
+$var wire 1 7 a $end
+$var wire 1 8 b $end
+$var wire 1 > carry $end
+$var wire 1 ; sum $end
+$upscope $end
+$scope module second $end
+$var wire 1 ; a $end
+$var wire 1 9 b $end
+$var wire 1 = carry $end
+$var wire 1 < sum $end
+$upscope $end
+$upscope $end
+$scope module column2 $end
+$var wire 1 ? a $end
+$var wire 1 @ b $end
+$var wire 1 A carry_in $end
+$var wire 1 B carry_out $end
+$var wire 1 C sum_ab $end
+$var wire 1 D sum $end
+$var wire 1 E carry_extra $end
+$var wire 1 F carry_ab $end
+$scope module first $end
+$var wire 1 ? a $end
+$var wire 1 @ b $end
+$var wire 1 F carry $end
+$var wire 1 C sum $end
+$upscope $end
+$scope module second $end
+$var wire 1 C a $end
+$var wire 1 A b $end
+$var wire 1 E carry $end
+$var wire 1 D sum $end
+$upscope $end
+$upscope $end
+$scope module column3 $end
+$var wire 1 G a $end
+$var wire 1 H b $end
+$var wire 1 I carry_in $end
+$var wire 1 # carry_out $end
+$var wire 1 J sum_ab $end
+$var wire 1 K sum $end
+$var wire 1 L carry_extra $end
+$var wire 1 M carry_ab $end
+$scope module first $end
+$var wire 1 G a $end
+$var wire 1 H b $end
+$var wire 1 M carry $end
+$var wire 1 J sum $end
+$upscope $end
+$scope module second $end
+$var wire 1 J a $end
+$var wire 1 I b $end
+$var wire 1 L carry $end
+$var wire 1 K sum $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope task show $end
+$var reg 4 N in_a [3:0] $end
+$var reg 4 O in_b [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1 O
+b1 N
+0M
+0L
+0K
+0J
+0I
+0H
+0G
+0F
+0E
+0D
+0C
+0B
+0A
+0@
+0?
+0>
+0=
+1<
+0;
+0:
+19
+08
+07
+16
+05
+04
+03
+12
+11
+10
+b1 /
+b10 .
+b1 -
+b1 ,
+bx +
+bx *
+b0 )
+b0 (
+bx '
+0&
+b1 %
+b1 $
+0#
+b10 "
+b10 !
+$end
+#10
+0D
+0A
+09
+b1011 "
+b0 /
+b1011 !
+b1011 .
+0:
+1K
+14
+02
+1<
+0=
+1J
+13
+06
+1;
+1H
+00
+17
+b1001 %
+b1001 -
+b10 $
+b10 ,
+b1001 O
+b10 N
+#20
+b1010 "
+1I
+19
+b1010 !
+b1010 .
+b101 /
+1K
+04
+12
+1<
+1B
+0J
+03
+16
+0;
+1F
+1@
+0H
+10
+07
+1?
+b101 %
+b101 -
+b101 $
+b101 ,
+b101 O
+b101 N
+#30
+1E
+0<
+1I
+1A
+09
+b10000 "
+b110 /
+b0 !
+b0 .
+1#
+02
+1:
+0D
+1B
+0K
+1L
+06
+1>
+1C
+0F
+1J
+01
+18
+00
+17
+0?
+1G
+b110 %
+b110 -
+b1010 $
+b1010 ,
+b110 O
+b1010 N
+#40
+$dumpoff
+bx O
+bx N
+xM
+xL
+xK
+xJ
+xI
+xH
+xG
+xF
+xE
+xD
+xC
+xB
+xA
+x@
+x?
+x>
+x=
+x<
+x;
+x:
+x9
+x8
+x7
+x6
+x5
+x4
+x3
+x2
+x1
+x0
+bx /
+bx .
+bx -
+bx ,
+bx +
+bx *
+bx )
+bx (
+bx '
+x&
+bx %
+bx $
+x#
+bx "
+bx !
+$end
