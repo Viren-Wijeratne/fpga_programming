@@ -1,4 +1,5 @@
 # Lessons from the full_adder.v and full_adder_tb.v
+# Half Adder
 - When writing a for loop make sure not to use ++ in verilog, eg: i++ or ++i does not exist in verilog, for that use i=i+1 instead
 - The full adder user two half_adder modules named first and second to create the full_adder
 - Without discretly defining the expected outputs we let the tools calculate them and use the results to compare with the circuit outputs (in the tb)
@@ -14,6 +15,7 @@ carry_in--------------------------->|            |--sum-------------------------
     b-->|            |--carry_ab----------------------------------->|    |
         +------------+                                              +----+
 
+# Full Adder
 - Consider the for loop in the full_adder_tb.v
 ```verilog
     for (i=0; i<8; i=i+1)begin      //Verilog has no i++
@@ -57,3 +59,19 @@ carry_out<--| col7 |<-------| col6 |<--| col5 |<--| col4 |<--| col3 |<--| col2 |
                |               |          |          |          |          |               |               |
                v               v          v          v          v          v               v               v
               sum[7]          sum[6]     sum[5]     sum[4]     sum[3]     sum[2]          sum[1]          sum[0]
+
+# Subtracting binary numbers
+- Substraction of two numbers can be done by inverting the second operand to negative and add the two operands a + (-b)
+- Inorder to convert a binary number to a negative number (x) we need to 
+    1. Take its bitwise inverse (~x)
+    2. Add 1 ((~x) + 1, or simply -x on a vector/expression of fixed width)   
+
+- We can declare explicitley a number to be signed
+```verilog
+    parameter signed [7:0] FIRST = 8'sd42;      // "s" in "8'sd23" refers to signed 
+```
+# Multiplexing
+```verilog
+    assign a = btn1_pressed ? FIRST     :8'sd0;
+```
+- This looks like a IF ternary operator in C, and it acts like it as well but in terms of circuits it implements a multiplexer
