@@ -1,3 +1,4 @@
+// Scanning LEDs
 module top(
     input wire clk,
     output wire [5:0] led
