@@ -37,3 +37,16 @@
     | assign                 | =  |                             |
     | Test Bench             | =  | reg (variable)              |
     +------------------------+----+-----------------------------+
+
+# State Machine
+## LED Scanner
+- When implementing scanner, the problem arrives when the LED at a position other than the two terminals does really know to what side it should move
+- So we need to have an idea about the previous state or direction where the bit shifting was happening
+- Example:
+        Lxxxxx  - (1)
+        xxxLxx  - (2)
+        xxxLxx  - (3)
+- Here we can assume in the 2nd and the 3rd incident that the light went to the right and bounced back
+- But we have to show that this is the case for the lights to move correctly, for this we use a something like a flag, which is called a state
+- The state of the previous actions will then determine the current action of the circuit
+- This is called a **State Machine** 
