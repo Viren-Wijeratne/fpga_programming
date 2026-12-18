@@ -1,0 +1,164 @@
+$date
+	Fri Dec 18 15:01:41 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module scanner_tb $end
+$var wire 6 ! light [5:0] $end
+$var reg 1 " clk $end
+$var reg 1 # step $end
+$var integer 32 $ checked [31:0] $end
+$var integer 32 % errors [31:0] $end
+$scope module dut $end
+$var wire 1 " clk $end
+$var wire 1 # step $end
+$var parameter 32 & GOING_DOWN $end
+$var parameter 32 ' GOING_UP $end
+$var reg 6 ( light [5:0] $end
+$var reg 1 ) state $end
+$upscope $end
+$scope task tick_and_check $end
+$var reg 6 * expected [5:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b0 '
+b1 &
+$end
+#0
+$dumpvars
+b1 *
+0)
+b1 (
+b0 %
+b0 $
+0#
+0"
+b1 !
+$end
+#5
+1"
+#10
+b1 $
+0"
+#15
+1"
+#20
+b10 *
+1#
+b10 $
+0"
+#25
+b10 !
+b10 (
+1"
+#30
+b100 *
+b11 $
+0"
+#35
+b100 !
+b100 (
+1"
+#40
+b1000 *
+b100 $
+0"
+#45
+b1000 !
+b1000 (
+1"
+#50
+b10000 *
+b101 $
+0"
+#55
+b10000 !
+b10000 (
+1"
+#60
+b100000 *
+b110 $
+0"
+#65
+b100000 !
+b100000 (
+1"
+#70
+b10000 *
+b111 $
+0"
+#75
+b10000 !
+b10000 (
+1)
+1"
+#80
+b1000 *
+b1000 $
+0"
+#85
+b1000 !
+b1000 (
+1"
+#90
+b100 *
+b1001 $
+0"
+#95
+b100 !
+b100 (
+1"
+#100
+b10 *
+b1010 $
+0"
+#105
+b10 !
+b10 (
+1"
+#110
+b1 *
+b1011 $
+0"
+#115
+b1 !
+b1 (
+1"
+#120
+b10 *
+b1100 $
+0"
+#125
+b10 !
+b10 (
+0)
+1"
+#130
+b100 *
+b1101 $
+0"
+#135
+b100 !
+b100 (
+1"
+#140
+0#
+b1110 $
+0"
+#145
+1"
+#150
+b1111 $
+0"
+#155
+1"
+#160
+b10000 $
+0"

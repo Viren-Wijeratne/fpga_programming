@@ -1,0 +1,65 @@
+$date
+	Thu Dec 17 12:49:13 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module flipflop_tb $end
+$var wire 1 ! q $end
+$var reg 1 " clk $end
+$var reg 1 # d $end
+$var integer 32 $ errors [31:0] $end
+$scope module dut $end
+$var wire 1 " clk $end
+$var wire 1 # d $end
+$var reg 1 ! q $end
+$upscope $end
+$scope task check $end
+$var reg 1 % expected $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+x%
+b0 $
+0#
+0"
+0!
+$end
+#5
+1"
+#7
+1#
+#10
+0"
+#13
+0%
+#15
+1!
+1"
+#17
+1%
+#18
+0#
+#20
+0"
+#22
+1#
+#25
+1"
+#28
+0#
+#30
+0"
+#35
+0!
+1"
+#37
+0%

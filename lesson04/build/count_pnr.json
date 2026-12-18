@@ -1,0 +1,4335 @@
+{
+  "creator": "Next Generation Place and Route (Version nextpnr-0.11.1-144-g2b232794)",
+  "modules": {
+    "top": {
+      "settings": {
+        "route": "00000000000000000000000000000001",
+        "router/tmg_ripup": "0 ",
+        "router1/useEstimate": "1 ",
+        "router1/fullCleanupReroute": "1 ",
+        "router1/cleanupReroute": "1 ",
+        "router1/maxIterCnt": "200",
+        "place": "00000000000000000000000000000001",
+        "placer1/startTemp": "1.000000",
+        "placer1/minBelsForGridPick": "64",
+        "placer1/netShareWeight": "0.000000",
+        "placer1/constraintWeight": "10.000000",
+        "placerHeap/cellPlacementTimeout": "8",
+        "placerHeap/noCtrlSet": "0 ",
+        "placerHeap/netShareWeight": "0.000000",
+        "placerHeap/parallelRefine": "0 ",
+        "pack": "00000000000000000000000000000001",
+        "synth": "00000000000000000000000000000001",
+        "placerHeap/timingWeight": "10 ",
+        "placerHeap/criticalityExponent": "2",
+        "placerHeap/beta": "0.900000",
+        "placerHeap/alpha": "0.100000",
+        "seed": "0011000101000001010110010010011001010011010110001001011110010011",
+        "arch.type": " ",
+        "arch.name": "himbaechel",
+        "router": "default",
+        "placer": "heap",
+        "auto_freq": "00000000000000000000000000000000",
+        "timing_driven": "00000000000000000000000000000001",
+        "target_freq": "27000000.000000",
+        "cst.filename": "count.cst",
+        "packer.partno": "GW1NR-LV9QN88PC6/I5",
+        "packer.chipdb": "GW1N-9C",
+        "packer.arch": "himbaechel/gowin"
+      },
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "count.v:2.1-30.10"
+      },
+      "ports": {
+        "led": {
+          "direction": "output",
+          "bits": [ 7875, 7872, 7868, 7864, 7860, 7857 ]
+        },
+        "clk": {
+          "direction": "input",
+          "bits": [ 7732 ]
+        },
+        "btn2": {
+          "direction": "input",
+          "bits": [ 7731 ]
+        },
+        "btn1": {
+          "direction": "input",
+          "bits": [ 7730 ]
+        }
+      },
+      "cells": {
+        "step_timer.ticks_DFFR_Q_3_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X5Y15/LUT5"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8088 ],
+            "I3": [ 7951 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_4_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X4Y14/LUT3"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8086 ],
+            "I3": [ 7955 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_5_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X4Y14/LUT5"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8084 ],
+            "I3": [ 7959 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_6_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X5Y15/LUT4"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8082 ],
+            "I3": [ 7963 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_7_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X4Y14/LUT0"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8080 ],
+            "I3": [ 7967 ]
+          }
+        },
+        "count_DFFRE_Q_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X2Y16/LUT5"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8104 ],
+            "I3": [ 7809 ]
+          }
+        },
+        "count_DFFRE_Q_1_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X2Y16/LUT3"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8102 ],
+            "I3": [ 7812 ]
+          }
+        },
+        "count_DFFRE_Q_2_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X1Y16/LUT3"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8100 ],
+            "I3": [ 7819 ]
+          }
+        },
+        "count_DFFRE_Q_3_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X1Y14/LUT2"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8098 ],
+            "I3": [ 7824 ]
+          }
+        },
+        "count_DFFRE_Q_4_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X1Y16/LUT2"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8096 ],
+            "I3": [ 7829 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_13_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X3Y14/LUT5"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8094 ],
+            "I3": [ 7897 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_14_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X3Y14/LUT4"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8092 ],
+            "I3": [ 7901 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_15_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X3Y14/LUT1"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8090 ],
+            "I3": [ 7905 ]
+          }
+        },
+        "count_DFFRE_Q_D_ALU_SUM_DUMMY_ALULC": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "ALU_MODE": "C2L"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y17/ALU1"
+          },
+          "port_directions": {
+          },
+          "connections": {
+          }
+        },
+        "count_DFFRE_Q_4_D_ALU_SUM_CIN_ALU_COUT_HEAD_ALULC": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "ALU_MODE": "C2L"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y17/ALU0"
+          },
+          "port_directions": {
+            "I2": "input",
+            "COUT": "output"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "COUT": [ 8003 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_D_ALU_SUM_CIN_ALU_COUT_HEAD_ALULC": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "ALU_MODE": "C2L"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y15/ALU0"
+          },
+          "port_directions": {
+            "I2": "input",
+            "COUT": "output"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "COUT": [ 8002 ]
+          }
+        },
+        "GSR": {
+          "hide_name": 0,
+          "type": "GSR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/GSR"
+          },
+          "port_directions": {
+            "GSRI": "input"
+          },
+          "connections": {
+            "GSRI": [ 7997 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_D_ALU_SUM_CIN_ALU_COUT": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000000011000000111111",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y15/ALU1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7980 ],
+            "I3": [  ],
+            "I1": [ 7797 ],
+            "I0": [  ],
+            "COUT": [ 7978 ],
+            "CIN": [ 8002 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y15/ALU2",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7880 ],
+            "I3": [  ],
+            "I1": [ 7798 ],
+            "I0": [  ],
+            "COUT": [ 7946 ],
+            "CIN": [ 7978 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_9_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y15/ALU0",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7975 ],
+            "I3": [  ],
+            "I1": [ 7763 ],
+            "I0": [  ],
+            "COUT": [ 7973 ],
+            "CIN": [ 7887 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_9": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y15/DFF0",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7763 ],
+            "D": [ 7975 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_8_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y15/ALU1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7971 ],
+            "I3": [  ],
+            "I1": [ 7764 ],
+            "I0": [  ],
+            "COUT": [ 7969 ],
+            "CIN": [ 7973 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_8": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y15/DFF1",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7764 ],
+            "D": [ 7971 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_7_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y15/ALU2",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7967 ],
+            "I3": [  ],
+            "I1": [ 7749 ],
+            "I0": [  ],
+            "COUT": [ 7965 ],
+            "CIN": [ 7969 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_7": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y14/DFF0",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7749 ],
+            "D": [ 8080 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_6_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y15/ALU3",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7963 ],
+            "I3": [  ],
+            "I1": [ 7750 ],
+            "I0": [  ],
+            "COUT": [ 7961 ],
+            "CIN": [ 7965 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_6": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X5Y15/DFF4",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7750 ],
+            "D": [ 8082 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_5_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y15/ALU4",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7959 ],
+            "I3": [  ],
+            "I1": [ 7751 ],
+            "I0": [  ],
+            "COUT": [ 7957 ],
+            "CIN": [ 7961 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_5": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y14/DFF5",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7751 ],
+            "D": [ 8084 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_4_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y15/ALU5",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7955 ],
+            "I3": [  ],
+            "I1": [ 7752 ],
+            "I0": [  ],
+            "COUT": [ 7953 ],
+            "CIN": [ 7957 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_4": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y14/DFF3",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7752 ],
+            "D": [ 8086 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_3_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X5Y15/ALU0",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7951 ],
+            "I3": [  ],
+            "I1": [ 7745 ],
+            "I0": [  ],
+            "COUT": [ 7948 ],
+            "CIN": [ 7953 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_3": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X5Y15/DFF5",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7745 ],
+            "D": [ 8088 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_2_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X5Y15/ALU1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7926 ],
+            "I3": [  ],
+            "I1": [ 7746 ],
+            "I0": [  ],
+            "COUT": [ 7949 ],
+            "CIN": [ 7948 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_24_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y15/ALU3",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7944 ],
+            "I3": [  ],
+            "I1": [ 7799 ],
+            "I0": [  ],
+            "COUT": [ 7942 ],
+            "CIN": [ 7946 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_24": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y15/DFF3",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7799 ],
+            "D": [ 7944 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_23_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y15/ALU4",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7940 ],
+            "I3": [  ],
+            "I1": [ 7789 ],
+            "I0": [  ],
+            "COUT": [ 7938 ],
+            "CIN": [ 7942 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_23": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y15/DFF4",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7789 ],
+            "D": [ 7940 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_22_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y15/ALU5",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7936 ],
+            "I3": [  ],
+            "I1": [ 7791 ],
+            "I0": [  ],
+            "COUT": [ 7934 ],
+            "CIN": [ 7938 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_22": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y15/DFF5",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7791 ],
+            "D": [ 7936 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_21_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y15/ALU0",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7932 ],
+            "I3": [  ],
+            "I1": [ 7793 ],
+            "I0": [  ],
+            "COUT": [ 7930 ],
+            "CIN": [ 7934 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_21": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y15/DFF0",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7793 ],
+            "D": [ 7932 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_20_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y15/ALU1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7928 ],
+            "I3": [  ],
+            "I1": [ 7795 ],
+            "I0": [  ],
+            "COUT": [ 7923 ],
+            "CIN": [ 7930 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_20": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y15/DFF1",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7795 ],
+            "D": [ 7928 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_2": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X5Y15/DFF1",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7746 ],
+            "D": [ 7926 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_1_D_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "01"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y14/LUT0",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:135.23-136.15",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [ 7797 ],
+            "F": [ 7882 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_19_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y15/ALU2",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7921 ],
+            "I3": [  ],
+            "I1": [ 7801 ],
+            "I0": [  ],
+            "COUT": [ 7919 ],
+            "CIN": [ 7923 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_19": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y15/DFF2",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7801 ],
+            "D": [ 7921 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_18_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y15/ALU3",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7917 ],
+            "I3": [  ],
+            "I1": [ 7802 ],
+            "I0": [  ],
+            "COUT": [ 7915 ],
+            "CIN": [ 7919 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_18": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y15/DFF3",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7802 ],
+            "D": [ 7917 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_17_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y15/ALU4",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7913 ],
+            "I3": [  ],
+            "I1": [ 7803 ],
+            "I0": [  ],
+            "COUT": [ 7911 ],
+            "CIN": [ 7915 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_17": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y15/DFF4",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7803 ],
+            "D": [ 7913 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_16_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y15/ALU5",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7909 ],
+            "I3": [  ],
+            "I1": [ 7804 ],
+            "I0": [  ],
+            "COUT": [ 7907 ],
+            "CIN": [ 7911 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_16": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y15/DFF5",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7804 ],
+            "D": [ 7909 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_15_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y15/ALU0",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7905 ],
+            "I3": [  ],
+            "I1": [ 7755 ],
+            "I0": [  ],
+            "COUT": [ 7903 ],
+            "CIN": [ 7907 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_15": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y14/DFF1",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7755 ],
+            "D": [ 8090 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_14_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y15/ALU1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7901 ],
+            "I3": [  ],
+            "I1": [ 7756 ],
+            "I0": [  ],
+            "COUT": [ 7899 ],
+            "CIN": [ 7903 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_14": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y14/DFF4",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7756 ],
+            "D": [ 8092 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_13_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y15/ALU2",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7897 ],
+            "I3": [  ],
+            "I1": [ 7757 ],
+            "I0": [  ],
+            "COUT": [ 7895 ],
+            "CIN": [ 7899 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_13": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y14/DFF5",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7757 ],
+            "D": [ 8094 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_12_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y15/ALU3",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7893 ],
+            "I3": [  ],
+            "I1": [ 7758 ],
+            "I0": [  ],
+            "COUT": [ 7891 ],
+            "CIN": [ 7895 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_12": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y15/DFF3",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7758 ],
+            "D": [ 7893 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_11_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y15/ALU4",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7889 ],
+            "I3": [  ],
+            "I1": [ 7761 ],
+            "I0": [  ],
+            "COUT": [ 7886 ],
+            "CIN": [ 7891 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_11": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y15/DFF4",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7761 ],
+            "D": [ 7889 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_10_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y15/ALU5",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7884 ],
+            "I3": [  ],
+            "I1": [ 7762 ],
+            "I0": [  ],
+            "COUT": [ 7887 ],
+            "CIN": [ 7886 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_10": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y15/DFF5",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7762 ],
+            "D": [ 7884 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q_1": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y14/DFF0",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7797 ],
+            "D": [ 7882 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_timer.ticks_DFFR_Q": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y15/DFF2",
+            "src": "timer.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7769 ],
+            "Q": [ 7798 ],
+            "D": [ 7880 ],
+            "CLK": [ 7808 ]
+          }
+        },
+        "step_counter.clk_IBUF_O": {
+          "hide_name": 0,
+          "type": "IBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X46Y16/IOBA",
+            "src": "count.v:3.16-3.19",
+            "&IO_TYPE=LVCMOS33": "00000000000000000000000000000001",
+            "&PULL_MODE=UP": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7808 ],
+            "I": [ 7732 ]
+          }
+        },
+        "led_OBUF_O_I_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "01"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y21/LUT6",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:135.23-136.15",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [ 7810 ],
+            "F": [ 7856 ]
+          }
+        },
+        "led_OBUF_O_5_I_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "01"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y16/LUT0",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:135.23-136.15",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [ 7834 ],
+            "F": [ 7839 ]
+          }
+        },
+        "led_OBUF_O_5": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y14/IOBA",
+            "src": "count.v:6.23-6.26",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7875 ],
+            "I": [ 7839 ]
+          }
+        },
+        "led_OBUF_O_4_I_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "01"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y16/LUT1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:135.23-136.15",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [ 7830 ],
+            "F": [ 7871 ]
+          }
+        },
+        "led_OBUF_O_4": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y15/IOBB",
+            "src": "count.v:6.23-6.26",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7872 ],
+            "I": [ 7871 ]
+          }
+        },
+        "led_OBUF_O_3_I_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "01"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y20/LUT0",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:135.23-136.15",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [ 7825 ],
+            "F": [ 7867 ]
+          }
+        },
+        "led_OBUF_O_3": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y20/IOBB",
+            "src": "count.v:6.23-6.26",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7868 ],
+            "I": [ 7867 ]
+          }
+        },
+        "led_OBUF_O_2_I_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "01"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y20/LUT6",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:135.23-136.15",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [ 7820 ],
+            "F": [ 7863 ]
+          }
+        },
+        "led_OBUF_O_2": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y21/IOBB",
+            "src": "count.v:6.23-6.26",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7864 ],
+            "I": [ 7863 ]
+          }
+        },
+        "led_OBUF_O_1_I_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "01"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y24/LUT6",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:135.23-136.15",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [ 7813 ],
+            "F": [ 7859 ]
+          }
+        },
+        "led_OBUF_O_1": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y24/IOBB",
+            "src": "count.v:6.23-6.26",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7860 ],
+            "I": [ 7859 ]
+          }
+        },
+        "led_OBUF_O": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y25/IOBB",
+            "src": "count.v:6.23-6.26",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7857 ],
+            "I": [ 7856 ]
+          }
+        },
+        "count_DFFRE_Q_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y17/ALU0",
+            "src": "counter.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7809 ],
+            "I3": [  ],
+            "I1": [ 7810 ],
+            "I0": [  ],
+            "COUT": [ 7854 ],
+            "CIN": [ 7816 ]
+          }
+        },
+        "count_DFFRE_Q_CE_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "1000000000000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/LUT1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:159.41-159.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:153.41-153.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I3": "input",
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I3": [ 7754 ],
+            "I2": [ 7760 ],
+            "I1": [ 7744 ],
+            "I0": [ 7742 ],
+            "F": [ 7850 ]
+          }
+        },
+        "count_DFFRE_Q_CE_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/LUT0",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:159.41-159.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:152.41-152.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7849 ]
+          }
+        },
+        "count_DFFRE_Q_CE_MUX2_LUT6_O_I1_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/MUX0",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:159.41-159.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7748 ],
+            "O": [ 7842 ],
+            "I1": [ 7850 ],
+            "I0": [ 7849 ]
+          }
+        },
+        "count_DFFRE_Q_CE_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/LUT3",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:158.41-158.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:153.41-153.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7845 ]
+          }
+        },
+        "count_DFFRE_Q_CE_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/LUT2",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:158.41-158.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:152.41-152.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7844 ]
+          }
+        },
+        "count_DFFRE_Q_CE_MUX2_LUT6_O_I0_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/MUX2",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:158.41-158.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7748 ],
+            "O": [ 7841 ],
+            "I1": [ 7845 ],
+            "I0": [ 7844 ]
+          }
+        },
+        "count_DFFRE_Q_CE_MUX2_LUT6_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT6",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/MUX1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:160.14-160.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7770 ],
+            "O": [ 7806 ],
+            "I1": [ 7842 ],
+            "I0": [ 7841 ]
+          }
+        },
+        "count_DFFRE_Q_5": {
+          "hide_name": 0,
+          "type": "DFFRE",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y16/DFF0",
+            "src": "counter.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input",
+            "CE": "input"
+          },
+          "connections": {
+            "RESET": [ 7739 ],
+            "Q": [ 7834 ],
+            "D": [ 7839 ],
+            "CLK": [ 7808 ],
+            "CE": [ 7806 ]
+          }
+        },
+        "$PACKER_GND_DRV": {
+          "hide_name": 1,
+          "type": "GOWIN_GND",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/GND"
+          },
+          "port_directions": {
+            "G": "output"
+          },
+          "connections": {
+            "G": [ 7998 ]
+          }
+        },
+        "$PACKER_VCC_DRV": {
+          "hide_name": 1,
+          "type": "GOWIN_VCC",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/VCC"
+          },
+          "port_directions": {
+            "V": "output"
+          },
+          "connections": {
+            "V": [ 7997 ]
+          }
+        },
+        "count_DFFRE_Q_4_D_ALU_SUM_CIN_ALU_COUT": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000000011000000111111",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y17/ALU1",
+            "src": "counter.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7835 ],
+            "I3": [  ],
+            "I1": [ 7834 ],
+            "I0": [  ],
+            "COUT": [ 7832 ],
+            "CIN": [ 8003 ]
+          }
+        },
+        "count_DFFRE_Q_4_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y17/ALU2",
+            "src": "counter.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7829 ],
+            "I3": [  ],
+            "I1": [ 7830 ],
+            "I0": [  ],
+            "COUT": [ 7827 ],
+            "CIN": [ 7832 ]
+          }
+        },
+        "count_DFFRE_Q_4": {
+          "hide_name": 0,
+          "type": "DFFRE",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y16/DFF2",
+            "src": "counter.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input",
+            "CE": "input"
+          },
+          "connections": {
+            "RESET": [ 7739 ],
+            "Q": [ 7830 ],
+            "D": [ 8096 ],
+            "CLK": [ 7808 ],
+            "CE": [ 7806 ]
+          }
+        },
+        "count_DFFRE_Q_3_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y17/ALU3",
+            "src": "counter.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7824 ],
+            "I3": [  ],
+            "I1": [ 7825 ],
+            "I0": [  ],
+            "COUT": [ 7822 ],
+            "CIN": [ 7827 ]
+          }
+        },
+        "count_DFFRE_Q_3": {
+          "hide_name": 0,
+          "type": "DFFRE",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y14/DFF2",
+            "src": "counter.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input",
+            "CE": "input"
+          },
+          "connections": {
+            "RESET": [ 7739 ],
+            "Q": [ 7825 ],
+            "D": [ 8098 ],
+            "CLK": [ 7808 ],
+            "CE": [ 7806 ]
+          }
+        },
+        "count_DFFRE_Q_2_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y17/ALU4",
+            "src": "counter.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7819 ],
+            "I3": [  ],
+            "I1": [ 7820 ],
+            "I0": [  ],
+            "COUT": [ 7815 ],
+            "CIN": [ 7822 ]
+          }
+        },
+        "count_DFFRE_Q_2": {
+          "hide_name": 0,
+          "type": "DFFRE",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y16/DFF3",
+            "src": "counter.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input",
+            "CE": "input"
+          },
+          "connections": {
+            "RESET": [ 7739 ],
+            "Q": [ 7820 ],
+            "D": [ 8100 ],
+            "CLK": [ 7808 ],
+            "CE": [ 7806 ]
+          }
+        },
+        "count_DFFRE_Q_1_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y17/ALU5",
+            "src": "counter.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7997 ],
+            "SUM": [ 7812 ],
+            "I3": [  ],
+            "I1": [ 7813 ],
+            "I0": [  ],
+            "COUT": [ 7816 ],
+            "CIN": [ 7815 ]
+          }
+        },
+        "count_DFFRE_Q_1": {
+          "hide_name": 0,
+          "type": "DFFRE",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y16/DFF3",
+            "src": "counter.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input",
+            "CE": "input"
+          },
+          "connections": {
+            "RESET": [ 7739 ],
+            "Q": [ 7813 ],
+            "D": [ 8102 ],
+            "CLK": [ 7808 ],
+            "CE": [ 7806 ]
+          }
+        },
+        "count_DFFRE_Q": {
+          "hide_name": 0,
+          "type": "DFFRE",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y16/DFF5",
+            "src": "counter.v:11.1-18.4|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input",
+            "CE": "input"
+          },
+          "connections": {
+            "RESET": [ 7739 ],
+            "Q": [ 7810 ],
+            "D": [ 8104 ],
+            "CLK": [ 7808 ],
+            "CE": [ 7806 ]
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_S0_LUT4_F": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "0100000000000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y15/LUT6",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I3": "input",
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I3": [ 7804 ],
+            "I2": [ 7803 ],
+            "I1": [ 7802 ],
+            "I0": [ 7801 ],
+            "F": [ 7776 ]
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_S0_LUT3_F": {
+          "hide_name": 0,
+          "type": "LUT3",
+          "parameters": {
+            "INIT": "10000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y14/LUT7",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:143.23-144.37",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I2": [ 7799 ],
+            "I1": [ 7798 ],
+            "I0": [ 7797 ],
+            "F": [ 7780 ]
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "0000000000100000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/LUT5",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:159.41-159.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:153.41-153.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I3": "input",
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I3": [ 7795 ],
+            "I2": [ 7793 ],
+            "I1": [ 7791 ],
+            "I0": [ 7789 ],
+            "F": [ 7785 ]
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/LUT4",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:159.41-159.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:152.41-152.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7784 ]
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_I1_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/MUX4",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:159.41-159.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7780 ],
+            "O": [ 7775 ],
+            "I1": [ 7785 ],
+            "I0": [ 7784 ]
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/LUT7",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:158.41-158.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:153.41-153.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7779 ]
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/LUT6",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:158.41-158.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:152.41-152.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7778 ]
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_I0_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/MUX6",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:158.41-158.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7780 ],
+            "O": [ 7774 ],
+            "I1": [ 7779 ],
+            "I0": [ 7778 ]
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT6",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y14/MUX5",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:160.14-160.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7776 ],
+            "O": [ 7770 ],
+            "I1": [ 7775 ],
+            "I0": [ 7774 ]
+          }
+        },
+        "btn2_IBUF_I_O_LUT4_I3_F_MUX2_LUT5_I1_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y15/LUT6",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:152.41-152.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7768 ]
+          }
+        },
+        "btn2_IBUF_I_O_LUT4_I3_F_MUX2_LUT5_I1": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y15/MUX6",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7770 ],
+            "O": [ 7769 ],
+            "I1": [ 7766 ],
+            "I0": [ 7768 ]
+          }
+        },
+        "btn2_IBUF_I_O_LUT4_I3": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "1000000000000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y15/LUT7",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:153.41-153.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I3": "input",
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I3": [ 7748 ],
+            "I2": [ 7754 ],
+            "I1": [ 7760 ],
+            "I0": [ 7744 ],
+            "F": [ 7766 ]
+          }
+        },
+        "btn2_IBUF_I_O_LUT4_F_2": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "0010000000000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y14/LUT3",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I3": "input",
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I3": [ 7764 ],
+            "I2": [ 7763 ],
+            "I1": [ 7762 ],
+            "I0": [ 7761 ],
+            "F": [ 7760 ]
+          }
+        },
+        "btn2_IBUF_I_O_LUT4_F_1": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "1000000000000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y14/LUT2",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I3": "input",
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I3": [ 7758 ],
+            "I2": [ 7757 ],
+            "I1": [ 7756 ],
+            "I0": [ 7755 ],
+            "F": [ 7754 ]
+          }
+        },
+        "btn2_IBUF_I_O_LUT4_F": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "0001000000000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y15/LUT7",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I3": "input",
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I3": [ 7752 ],
+            "I2": [ 7751 ],
+            "I1": [ 7750 ],
+            "I0": [ 7749 ],
+            "F": [ 7748 ]
+          }
+        },
+        "btn2_IBUF_I_O_LUT2_F": {
+          "hide_name": 0,
+          "type": "LUT2",
+          "parameters": {
+            "INIT": "0001"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X5Y15/LUT2",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:139.23-140.26",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I1": [ 7746 ],
+            "I0": [ 7745 ],
+            "F": [ 7744 ]
+          }
+        },
+        "btn2_IBUF_I": {
+          "hide_name": 0,
+          "type": "IBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X1Y0/IOBA",
+            "src": "count.v:5.16-5.20",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7742 ],
+            "I": [ 7731 ]
+          }
+        },
+        "btn1_IBUF_I_O_LUT1_I0": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "01"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y11/LUT7",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:135.23-136.15",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [ 7736 ],
+            "F": [ 7739 ]
+          }
+        },
+        "btn1_IBUF_I": {
+          "hide_name": 0,
+          "type": "IBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y4/IOBA",
+            "src": "count.v:4.16-4.20",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7736 ],
+            "I": [ 7730 ]
+          }
+        }
+      },
+      "netnames": {
+        "count_DFFRE_Q$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8104 ] ,
+          "attributes": {
+            "ROUTING": "X2Y16/F5;;1;X2Y16/XD5;X2Y16/XD5/F5;1"
+          }
+        },
+        "count_DFFRE_Q_1$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8102 ] ,
+          "attributes": {
+            "ROUTING": "X2Y16/F3;;1;X2Y16/XD3;X2Y16/XD3/F3;1"
+          }
+        },
+        "count_DFFRE_Q_2$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8100 ] ,
+          "attributes": {
+            "ROUTING": "X1Y16/F3;;1;X1Y16/XD3;X1Y16/XD3/F3;1"
+          }
+        },
+        "count_DFFRE_Q_3$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8098 ] ,
+          "attributes": {
+            "ROUTING": "X1Y14/F2;;1;X1Y14/XD2;X1Y14/XD2/F2;1"
+          }
+        },
+        "count_DFFRE_Q_4$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8096 ] ,
+          "attributes": {
+            "ROUTING": "X1Y16/F2;;1;X1Y16/XD2;X1Y16/XD2/F2;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_13$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8094 ] ,
+          "attributes": {
+            "ROUTING": "X3Y14/F5;;1;X3Y14/XD5;X3Y14/XD5/F5;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_14$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8092 ] ,
+          "attributes": {
+            "ROUTING": "X3Y14/F4;;1;X3Y14/XD4;X3Y14/XD4/F4;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_15$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8090 ] ,
+          "attributes": {
+            "ROUTING": "X3Y14/F1;;1;X3Y14/XD1;X3Y14/XD1/F1;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_3$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8088 ] ,
+          "attributes": {
+            "ROUTING": "X5Y15/F5;;1;X5Y15/XD5;X5Y15/XD5/F5;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_4$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8086 ] ,
+          "attributes": {
+            "ROUTING": "X4Y14/F3;;1;X4Y14/XD3;X4Y14/XD3/F3;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_5$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8084 ] ,
+          "attributes": {
+            "ROUTING": "X4Y14/F5;;1;X4Y14/XD5;X4Y14/XD5/F5;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_6$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8082 ] ,
+          "attributes": {
+            "ROUTING": "X5Y15/F4;;1;X5Y15/XD4;X5Y15/XD4/F4;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_7$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8080 ] ,
+          "attributes": {
+            "ROUTING": "X4Y14/F0;;1;X4Y14/XD0;X4Y14/XD0/F0;1"
+          }
+        },
+        "count_DFFRE_Q_4_D_ALU_SUM_CIN_ALU_COUT_HEAD_ALULC": {
+          "hide_name": 0,
+          "bits": [ 8003 ] ,
+          "attributes": {
+            "ROUTING": "X1Y17/COUT0;;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_D_ALU_SUM_CIN_ALU_COUT_HEAD_ALULC": {
+          "hide_name": 0,
+          "bits": [ 8002 ] ,
+          "attributes": {
+            "ROUTING": "X1Y15/COUT0;;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_D_ALU_SUM_CIN_ALU_COUT_SUM": {
+          "hide_name": 0,
+          "bits": [ 7980 ] ,
+          "attributes": {
+            "ROUTING": " "
+          }
+        },
+        "step_timer.ticks_DFFR_Q_D_ALU_SUM_CIN": {
+          "hide_name": 0,
+          "bits": [ 7978 ] ,
+          "attributes": {
+            "ROUTING": "X1Y15/COUT1;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_9_D": {
+          "hide_name": 0,
+          "bits": [ 7975 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/F0;;1;X4Y15/XD0;X4Y15/XD0/F0;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_9_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7973 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/COUT0;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_8_D": {
+          "hide_name": 0,
+          "bits": [ 7971 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/F1;;1;X4Y15/XD1;X4Y15/XD1/F1;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_8_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7969 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/COUT1;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_7_D": {
+          "hide_name": 0,
+          "bits": [ 7967 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/F2;;1;X4Y15/N220;X4Y15/N220/F2;1;X4Y14/D0;X4Y14/D0/N221;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_7_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7965 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/COUT2;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_6_D": {
+          "hide_name": 0,
+          "bits": [ 7963 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/F3;;1;X4Y15/E100;X4Y15/E100/F3;1;X5Y15/D4;X5Y15/D4/E101;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_6_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7961 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/COUT3;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_5_D": {
+          "hide_name": 0,
+          "bits": [ 7959 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/F4;;1;X4Y15/N240;X4Y15/N240/F4;1;X4Y14/D5;X4Y14/D5/N241;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_5_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7957 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/COUT4;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_4_D": {
+          "hide_name": 0,
+          "bits": [ 7955 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/F5;;1;X4Y15/N100;X4Y15/N100/F5;1;X4Y14/D3;X4Y14/D3/N101;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_4_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7953 ] ,
+          "attributes": {
+            "ROUTING": "X5Y15/CIN0;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_3_D": {
+          "hide_name": 0,
+          "bits": [ 7951 ] ,
+          "attributes": {
+            "ROUTING": "X5Y15/F0;;1;X5Y15/D5;X5Y15/D5/F0;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_2_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7949 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_3_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7948 ] ,
+          "attributes": {
+            "ROUTING": "X5Y15/COUT0;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7946 ] ,
+          "attributes": {
+            "ROUTING": "X1Y15/COUT2;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_24_D": {
+          "hide_name": 0,
+          "bits": [ 7944 ] ,
+          "attributes": {
+            "ROUTING": "X1Y15/F3;;1;X1Y15/XD3;X1Y15/XD3/F3;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_24_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7942 ] ,
+          "attributes": {
+            "ROUTING": "X1Y15/COUT3;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_23_D": {
+          "hide_name": 0,
+          "bits": [ 7940 ] ,
+          "attributes": {
+            "ROUTING": "X1Y15/F4;;1;X1Y15/XD4;X1Y15/XD4/F4;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_23_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7938 ] ,
+          "attributes": {
+            "ROUTING": "X1Y15/COUT4;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_22_D": {
+          "hide_name": 0,
+          "bits": [ 7936 ] ,
+          "attributes": {
+            "ROUTING": "X1Y15/F5;;1;X1Y15/XD5;X1Y15/XD5/F5;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_22_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7934 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/CIN0;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_21_D": {
+          "hide_name": 0,
+          "bits": [ 7932 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/F0;;1;X2Y15/XD0;X2Y15/XD0/F0;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_21_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7930 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/COUT0;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_20_D": {
+          "hide_name": 0,
+          "bits": [ 7928 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/F1;;1;X2Y15/XD1;X2Y15/XD1/F1;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_2_D": {
+          "hide_name": 0,
+          "bits": [ 7926 ] ,
+          "attributes": {
+            "ROUTING": "X5Y15/F1;;1;X5Y15/XD1;X5Y15/XD1/F1;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_20_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7923 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/COUT1;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_19_D": {
+          "hide_name": 0,
+          "bits": [ 7921 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/F2;;1;X2Y15/XD2;X2Y15/XD2/F2;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_19_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7919 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/COUT2;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_18_D": {
+          "hide_name": 0,
+          "bits": [ 7917 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/F3;;1;X2Y15/XD3;X2Y15/XD3/F3;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_18_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7915 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/COUT3;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_17_D": {
+          "hide_name": 0,
+          "bits": [ 7913 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/F4;;1;X2Y15/XD4;X2Y15/XD4/F4;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_17_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7911 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/COUT4;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_16_D": {
+          "hide_name": 0,
+          "bits": [ 7909 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/F5;;1;X2Y15/XD5;X2Y15/XD5/F5;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_16_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7907 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/CIN0;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_15_D": {
+          "hide_name": 0,
+          "bits": [ 7905 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/F0;;1;X3Y15/N100;X3Y15/N100/F0;1;X3Y14/D1;X3Y14/D1/N101;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_15_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7903 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/COUT0;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_14_D": {
+          "hide_name": 0,
+          "bits": [ 7901 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/F1;;1;X3Y15/N130;X3Y15/N130/F1;1;X3Y14/D4;X3Y14/D4/N131;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_14_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7899 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/COUT1;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_13_D": {
+          "hide_name": 0,
+          "bits": [ 7897 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/F2;;1;X3Y15/N220;X3Y15/N220/F2;1;X3Y14/X07;X3Y14/X07/N221;1;X3Y14/D5;X3Y14/D5/X07;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_13_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7895 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/COUT2;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_12_D": {
+          "hide_name": 0,
+          "bits": [ 7893 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/F3;;1;X3Y15/XD3;X3Y15/XD3/F3;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_12_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7891 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/COUT3;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_11_D": {
+          "hide_name": 0,
+          "bits": [ 7889 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/F4;;1;X3Y15/XD4;X3Y15/XD4/F4;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_10_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7887 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/CIN0;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_11_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7886 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/COUT4;;1",
+            "src": "timer.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_10_D": {
+          "hide_name": 0,
+          "bits": [ 7884 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/F5;;1;X3Y15/XD5;X3Y15/XD5/F5;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_1_D": {
+          "hide_name": 0,
+          "bits": [ 7882 ] ,
+          "attributes": {
+            "ROUTING": "X1Y14/F0;;1;X1Y14/XD0;X1Y14/XD0/F0;1"
+          }
+        },
+        "step_timer.ticks_DFFR_Q_D": {
+          "hide_name": 0,
+          "bits": [ 7880 ] ,
+          "attributes": {
+            "ROUTING": "X1Y15/F2;;1;X1Y15/XD2;X1Y15/XD2/F2;1"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 7732 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "count.v:3.16-3.19"
+          }
+        },
+        "led[0]": {
+          "hide_name": 0,
+          "bits": [ 7875 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "count.v:6.23-6.26"
+          }
+        },
+        "led[1]": {
+          "hide_name": 0,
+          "bits": [ 7872 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "count.v:6.23-6.26"
+          }
+        },
+        "led_OBUF_O_4_I": {
+          "hide_name": 0,
+          "bits": [ 7871 ] ,
+          "attributes": {
+            "ROUTING": "X1Y16/F1;;1;X1Y16/N100;X1Y16/N100/F1;1;X1Y15/W200;X1Y15/W200/N101;1;X0Y15/D1;X0Y15/D1/W201;1"
+          }
+        },
+        "led[2]": {
+          "hide_name": 0,
+          "bits": [ 7868 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "count.v:6.23-6.26"
+          }
+        },
+        "led_OBUF_O_3_I": {
+          "hide_name": 0,
+          "bits": [ 7867 ] ,
+          "attributes": {
+            "ROUTING": "X1Y20/F0;;1;X1Y20/EW20;X1Y20/EW20/F0;1;X0Y20/D1;X0Y20/D1/W121;1"
+          }
+        },
+        "led[3]": {
+          "hide_name": 0,
+          "bits": [ 7864 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "count.v:6.23-6.26"
+          }
+        },
+        "led_OBUF_O_2_I": {
+          "hide_name": 0,
+          "bits": [ 7863 ] ,
+          "attributes": {
+            "ROUTING": "X1Y20/F6;;1;X1Y20/S100;X1Y20/S100/F6;1;X1Y21/W200;X1Y21/W200/S101;1;X0Y21/D1;X0Y21/D1/W201;1"
+          }
+        },
+        "led[4]": {
+          "hide_name": 0,
+          "bits": [ 7860 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "count.v:6.23-6.26"
+          }
+        },
+        "led_OBUF_O_1_I": {
+          "hide_name": 0,
+          "bits": [ 7859 ] ,
+          "attributes": {
+            "ROUTING": "X1Y24/F6;;1;X1Y24/EW20;X1Y24/EW20/F6;1;X0Y24/D1;X0Y24/D1/W121;1"
+          }
+        },
+        "led[5]": {
+          "hide_name": 0,
+          "bits": [ 7857 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "count.v:6.23-6.26"
+          }
+        },
+        "led_OBUF_O_I": {
+          "hide_name": 0,
+          "bits": [ 7856 ] ,
+          "attributes": {
+            "ROUTING": "X1Y21/F6;;1;X1Y21/W100;X1Y21/W100/F6;1;X0Y21/S200;X0Y21/S200/W101;1;X0Y23/S200;X0Y23/S200/S202;1;X0Y25/D1;X0Y25/D1/S202;1"
+          }
+        },
+        "count_DFFRE_Q_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7854 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "counter.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "count_DFFRE_Q_CE_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7850 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/F1;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:159.41-159.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "count_DFFRE_Q_CE_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7849 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/F0;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:159.41-159.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "count_DFFRE_Q_CE_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7845 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/F3;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:158.41-158.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "count_DFFRE_Q_CE_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7844 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/F2;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:158.41-158.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "count_DFFRE_Q_CE_MUX2_LUT6_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7842 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/OF0;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:157.13-157.15"
+          }
+        },
+        "count_DFFRE_Q_CE_MUX2_LUT6_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7841 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/OF2;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:157.9-157.11"
+          }
+        },
+        "led_OBUF_O_5_I": {
+          "hide_name": 0,
+          "bits": [ 7839 ] ,
+          "attributes": {
+            "ROUTING": "X2Y16/W200;X2Y16/W200/F0;1;X0Y16/N200;X0Y16/N200/W202;1;X0Y14/X01;X0Y14/X01/N202;1;X0Y14/A0;X0Y14/A0/X01;1;X2Y16/F0;;1;X2Y16/XD0;X2Y16/XD0/F0;1"
+          }
+        },
+        "count_DFFRE_Q_4_D_ALU_SUM_CIN_ALU_COUT_SUM": {
+          "hide_name": 0,
+          "bits": [ 7835 ] ,
+          "attributes": {
+            "ROUTING": " "
+          }
+        },
+        "count[0]": {
+          "hide_name": 0,
+          "bits": [ 7834 ] ,
+          "attributes": {
+            "ROUTING": "X2Y16/X01;X2Y16/X01/Q0;1;X2Y16/A0;X2Y16/A0/X01;1;X2Y16/Q0;;1;X2Y16/EW10;X2Y16/EW10/Q0;1;X1Y16/S210;X1Y16/S210/W111;1;X1Y17/B1;X1Y17/B1/S211;1",
+            "src": "count.v:10.16-10.21"
+          }
+        },
+        "count_DFFRE_Q_4_D_ALU_SUM_CIN": {
+          "hide_name": 0,
+          "bits": [ 7832 ] ,
+          "attributes": {
+            "ROUTING": "X1Y17/COUT1;;1",
+            "src": "counter.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "count[1]": {
+          "hide_name": 0,
+          "bits": [ 7830 ] ,
+          "attributes": {
+            "ROUTING": "X1Y16/X01;X1Y16/X01/Q2;1;X1Y16/A1;X1Y16/A1/X01;1;X1Y16/Q2;;1;X1Y16/SN10;X1Y16/SN10/Q2;1;X1Y17/B2;X1Y17/B2/S111;1",
+            "src": "count.v:10.16-10.21"
+          }
+        },
+        "count_DFFRE_Q_4_D": {
+          "hide_name": 0,
+          "bits": [ 7829 ] ,
+          "attributes": {
+            "ROUTING": "X1Y17/F2;;1;X1Y17/N220;X1Y17/N220/F2;1;X1Y16/D2;X1Y16/D2/N221;1"
+          }
+        },
+        "count_DFFRE_Q_4_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7827 ] ,
+          "attributes": {
+            "ROUTING": "X1Y17/COUT2;;1",
+            "src": "counter.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "count[2]": {
+          "hide_name": 0,
+          "bits": [ 7825 ] ,
+          "attributes": {
+            "ROUTING": "X1Y18/S260;X1Y18/S260/S232;1;X1Y20/X01;X1Y20/X01/S262;1;X1Y20/A0;X1Y20/A0/X01;1;X1Y14/Q2;;1;X1Y14/S220;X1Y14/S220/Q2;1;X1Y16/S230;X1Y16/S230/S222;1;X1Y17/B3;X1Y17/B3/S231;1",
+            "src": "count.v:10.16-10.21"
+          }
+        },
+        "count_DFFRE_Q_3_D": {
+          "hide_name": 0,
+          "bits": [ 7824 ] ,
+          "attributes": {
+            "ROUTING": "X1Y17/F3;;1;X1Y17/SN10;X1Y17/SN10/F3;1;X1Y16/N210;X1Y16/N210/N111;1;X1Y14/X08;X1Y14/X08/N212;1;X1Y14/D2;X1Y14/D2/X08;1"
+          }
+        },
+        "count_DFFRE_Q_3_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7822 ] ,
+          "attributes": {
+            "ROUTING": "X1Y17/COUT3;;1",
+            "src": "counter.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "count[3]": {
+          "hide_name": 0,
+          "bits": [ 7820 ] ,
+          "attributes": {
+            "ROUTING": "X1Y17/S220;X1Y17/S220/S121;1;X1Y19/S230;X1Y19/S230/S222;1;X1Y20/A6;X1Y20/A6/S231;1;X1Y16/Q3;;1;X1Y16/SN20;X1Y16/SN20/Q3;1;X1Y17/B4;X1Y17/B4/S121;1",
+            "src": "count.v:10.16-10.21"
+          }
+        },
+        "count_DFFRE_Q_2_D": {
+          "hide_name": 0,
+          "bits": [ 7819 ] ,
+          "attributes": {
+            "ROUTING": "X1Y17/F4;;1;X1Y17/N100;X1Y17/N100/F4;1;X1Y16/D3;X1Y16/D3/N101;1"
+          }
+        },
+        "$PACKER_GND": {
+          "hide_name": 1,
+          "bits": [ 7998 ] ,
+          "attributes": {
+            "ROUTING": " "
+          }
+        },
+        "count_DFFRE_Q_1_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7816 ] ,
+          "attributes": {
+            "ROUTING": "X2Y17/CIN0;;1",
+            "src": "counter.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "count_DFFRE_Q_2_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7815 ] ,
+          "attributes": {
+            "ROUTING": "X1Y17/COUT4;;1",
+            "src": "counter.v:16.18-16.27|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/arith_map.v:57.7-63.5|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_sim.v:1103.25-1103.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "count[4]": {
+          "hide_name": 0,
+          "bits": [ 7813 ] ,
+          "attributes": {
+            "ROUTING": "X1Y18/S820;X1Y18/S820/S272;1;X1Y26/N240;X1Y26/N240/S828;1;X1Y24/X03;X1Y24/X03/N242;1;X1Y24/A6;X1Y24/A6/X03;1;X2Y16/Q3;;1;X2Y16/W130;X2Y16/W130/Q3;1;X1Y16/S270;X1Y16/S270/W131;1;X1Y17/B5;X1Y17/B5/S271;1",
+            "src": "count.v:10.16-10.21"
+          }
+        },
+        "count_DFFRE_Q_1_D": {
+          "hide_name": 0,
+          "bits": [ 7812 ] ,
+          "attributes": {
+            "ROUTING": "X1Y17/F5;;1;X1Y17/E100;X1Y17/E100/F5;1;X2Y17/N200;X2Y17/N200/E101;1;X2Y16/D3;X2Y16/D3/N201;1"
+          }
+        },
+        "count[5]": {
+          "hide_name": 0,
+          "bits": [ 7810 ] ,
+          "attributes": {
+            "ROUTING": "X2Y17/S250;X2Y17/S250/S111;1;X2Y19/S250;X2Y19/S250/S252;1;X2Y21/W250;X2Y21/W250/S252;1;X1Y21/A6;X1Y21/A6/W251;1;X2Y16/Q5;;1;X2Y16/SN10;X2Y16/SN10/Q5;1;X2Y17/B0;X2Y17/B0/S111;1",
+            "src": "count.v:10.16-10.21"
+          }
+        },
+        "count_DFFRE_Q_D": {
+          "hide_name": 0,
+          "bits": [ 7809 ] ,
+          "attributes": {
+            "ROUTING": "X2Y17/F0;;1;X2Y17/N130;X2Y17/N130/F0;1;X2Y16/D5;X2Y16/D5/N131;1"
+          }
+        },
+        "step_counter.clk": {
+          "hide_name": 0,
+          "bits": [ 7808 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/CLK0;X4Y15/CLK0/GB00;5;X4Y14/CLK0;X4Y14/CLK0/GB00;5;X4Y14/CLK2;X4Y14/CLK2/GB00;5;X4Y14/CLK1;X4Y14/CLK1/GB00;5;X5Y15/CLK2;X5Y15/CLK2/GB00;5;X1Y15/CLK2;X1Y15/CLK2/GB00;5;X2Y15/CLK0;X2Y15/CLK0/GB00;5;X5Y15/CLK0;X5Y15/CLK0/GB00;5;X2Y15/CLK1;X2Y15/CLK1/GB00;5;X2Y15/CLK2;X2Y15/CLK2/GB00;5;X3Y14/CLK0;X3Y14/CLK0/GB00;5;X3Y14/CLK2;X3Y14/CLK2/GB00;5;X3Y15/CLK1;X3Y15/CLK1/GB00;5;X3Y15/CLK2;X3Y15/CLK2/GB00;5;X1Y14/CLK0;X1Y14/CLK0/GB00;5;X0Y15/GB00;X3Y15/GBO0/GT00;5;X1Y15/CLK1;X1Y15/CLK1/GB00;5;X2Y16/CLK0;X2Y16/CLK0/GB00;5;X0Y14/GB00;X3Y14/GBO0/GT00;5;X1Y14/CLK1;X1Y14/CLK1/GB00;5;X1Y16/CLK1;X1Y16/CLK1/GB00;5;X2Y16/CLK1;X2Y16/CLK1/GB00;5;X27Y9/SPINE16;X27Y9/SPINE16/PCLKR1;5;X3Y10/GT00;X3Y19/GT00/SPINE16;5;X0Y16/GB00;X3Y16/GBO0/GT00;5;X2Y16/CLK2;X2Y16/CLK2/GB00;5;X46Y16/F6;;5",
+            "src": "timer.v:2.16-2.19",
+            "hdlname": "step_timer clk"
+          }
+        },
+        "count_DFFRE_Q_CE": {
+          "hide_name": 0,
+          "bits": [ 7806 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/W210;X2Y14/W210/OF1;1;X1Y14/CE1;X1Y14/CE1/W211;1;X2Y16/CE1;X2Y16/CE1/S212;1;X2Y16/CE2;X2Y16/CE2/S212;1;X2Y16/CE0;X2Y16/CE0/S212;1;X2Y14/OF1;;1;X2Y14/S210;X2Y14/S210/OF1;1;X2Y16/W210;X2Y16/W210/S212;1;X1Y16/CE1;X1Y16/CE1/W211;1"
+          }
+        },
+        "step_timer.ticks[10]": {
+          "hide_name": 0,
+          "bits": [ 7804 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/X04;X2Y15/X04/Q5;1;X2Y15/D6;X2Y15/D6/X04;1;X2Y15/Q5;;1;X2Y15/W100;X2Y15/W100/Q5;1;X2Y15/B5;X2Y15/B5/W100;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[9]": {
+          "hide_name": 0,
+          "bits": [ 7803 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/N130;X2Y15/N130/Q4;1;X2Y15/C6;X2Y15/C6/N130;1;X2Y15/Q4;;1;X2Y15/N240;X2Y15/N240/Q4;1;X2Y15/B4;X2Y15/B4/N240;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[8]": {
+          "hide_name": 0,
+          "bits": [ 7802 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/W130;X2Y15/W130/Q3;1;X2Y15/B6;X2Y15/B6/W130;1;X2Y15/Q3;;1;X2Y15/B3;X2Y15/B3/Q3;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[7]": {
+          "hide_name": 0,
+          "bits": [ 7801 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/A6;X2Y15/A6/X01;1;X2Y15/Q2;;1;X2Y15/X01;X2Y15/X01/Q2;1;X2Y15/B2;X2Y15/B2/X01;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[2]": {
+          "hide_name": 0,
+          "bits": [ 7799 ] ,
+          "attributes": {
+            "ROUTING": "X1Y15/SN10;X1Y15/SN10/Q3;1;X1Y14/C7;X1Y14/C7/N111;1;X1Y15/Q3;;1;X1Y15/B3;X1Y15/B3/Q3;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[1]": {
+          "hide_name": 0,
+          "bits": [ 7798 ] ,
+          "attributes": {
+            "ROUTING": "X1Y15/X01;X1Y15/X01/Q2;1;X1Y15/B2;X1Y15/B2/X01;1;X1Y15/Q2;;1;X1Y15/N100;X1Y15/N100/Q2;1;X1Y14/B7;X1Y14/B7/N101;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[0]": {
+          "hide_name": 0,
+          "bits": [ 7797 ] ,
+          "attributes": {
+            "ROUTING": "X1Y14/A0;X1Y14/A0/X01;1;X1Y14/X01;X1Y14/X01/Q0;1;X1Y14/A7;X1Y14/A7/X01;1;X1Y14/Q0;;1;X1Y14/SN10;X1Y14/SN10/Q0;1;X1Y15/B1;X1Y15/B1/S111;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_S0[3]": {
+          "hide_name": 0,
+          "bits": [ 7795 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/SN20;X2Y15/SN20/Q1;1;X2Y14/N260;X2Y14/N260/N121;1;X2Y14/D5;X2Y14/D5/N260;1;X2Y15/Q1;;1;X2Y15/B1;X2Y15/B1/Q1;1",
+            "hdlname": "step_timer ticks",
+            "src": "timer.v:8.12-8.17",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_S0[2]": {
+          "hide_name": 0,
+          "bits": [ 7793 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/SN10;X2Y15/SN10/Q0;1;X2Y14/C5;X2Y14/C5/N111;1;X2Y15/Q0;;1;X2Y15/X05;X2Y15/X05/Q0;1;X2Y15/B0;X2Y15/B0/X05;1",
+            "hdlname": "step_timer ticks",
+            "src": "timer.v:8.12-8.17",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_S0[1]": {
+          "hide_name": 0,
+          "bits": [ 7791 ] ,
+          "attributes": {
+            "ROUTING": "X1Y15/X08;X1Y15/X08/Q5;1;X1Y15/B5;X1Y15/B5/X08;1;X1Y15/Q5;;1;X1Y15/E130;X1Y15/E130/Q5;1;X2Y15/N270;X2Y15/N270/E131;1;X2Y14/B5;X2Y14/B5/N271;1",
+            "hdlname": "step_timer ticks",
+            "src": "timer.v:8.12-8.17",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_S0[0]": {
+          "hide_name": 0,
+          "bits": [ 7789 ] ,
+          "attributes": {
+            "ROUTING": "X1Y15/N130;X1Y15/N130/Q4;1;X1Y14/E270;X1Y14/E270/N131;1;X2Y14/A5;X2Y14/A5/E271;1;X1Y15/X03;X1Y15/X03/Q4;1;X1Y15/B4;X1Y15/B4/X03;1;X1Y15/Q4;;1",
+            "hdlname": "step_timer ticks",
+            "src": "timer.v:8.12-8.17",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7785 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/F5;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:159.41-159.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7784 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/F4;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:159.41-159.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_S0[4]": {
+          "hide_name": 0,
+          "bits": [ 7780 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/SEL4;X2Y14/SEL4/E261;1;X1Y14/F7;;1;X1Y14/E130;X1Y14/E130/F7;1;X1Y14/E260;X1Y14/E260/E130;1;X2Y14/SEL6;X2Y14/SEL6/E261;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7779 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/F7;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:158.41-158.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7778 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/F6;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:158.41-158.66|/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_S0[5]": {
+          "hide_name": 0,
+          "bits": [ 7776 ] ,
+          "attributes": {
+            "ROUTING": "X2Y15/F6;;1;X2Y15/N260;X2Y15/N260/F6;1;X2Y14/SEL5;X2Y14/SEL5/N261;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7775 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/OF4;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:157.13-157.15"
+          }
+        },
+        "btn2_IBUF_I_O_MUX2_LUT6_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7774 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/OF6;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:157.9-157.11"
+          }
+        },
+        "$PACKER_VCC": {
+          "hide_name": 1,
+          "bits": [ 7997 ] ,
+          "attributes": {
+            "ROUTING": "X2Y17/C0;X2Y17/C0/N261;1;X2Y18/N260;X2Y18/N260/VCC;1;X2Y18/VCC;;1;X4Y15/C4;X4Y15/C4/N222;1;X4Y17/N220;X4Y17/N220/VCC;1;X4Y17/VCC;;1;X1Y15/C4;X1Y15/C4/E242;1;X0Y15/W240;X0Y15/W240/VCC;1;X1Y15/C3;X1Y15/C3/S262;1;X1Y13/S260;X1Y13/S260/VCC;1;X1Y17/C0;X1Y17/C0/N261;1;X1Y18/N260;X1Y18/N260/VCC;1;X1Y17/C3;X1Y17/C3/N262;1;X1Y19/N260;X1Y19/N260/VCC;1;X1Y19/VCC;;1;X5Y15/C1;X5Y15/C1/S242;1;X5Y13/S240;X5Y13/S240/VCC;1;X5Y13/VCC;;1;X5Y15/C0;X5Y15/C0/N242;1;X5Y17/N240;X5Y17/N240/VCC;1;X5Y17/VCC;;1;X3Y15/C3;X3Y15/C3/X04;1;X3Y15/X04;X3Y15/X04/VCC;1;X2Y15/C3;X2Y15/C3/N262;1;X2Y17/N260;X2Y17/N260/VCC;1;X2Y17/VCC;;1;X1Y15/C1;X1Y15/C1/X04;1;X1Y15/X04;X1Y15/X04/VCC;1;X2Y15/C5;X2Y15/C5/S222;1;X2Y13/S220;X2Y13/S220/VCC;1;X2Y13/VCC;;1;X3Y15/C5;X3Y15/C5/N201;1;X3Y16/N200;X3Y16/N200/VCC;1;X4Y15/C2;X4Y15/C2/W262;1;X6Y15/W260;X6Y15/W260/VCC;1;X6Y15/VCC;;1;X1Y15/C5;X1Y15/C5/S222;1;X1Y13/S220;X1Y13/S220/VCC;1;X1Y13/VCC;;1;X1Y17/C1;X1Y17/C1/E262;1;X0Y17/W260;X0Y17/W260/VCC;1;X0Y17/VCC;;1;X3Y15/C0;X3Y15/C0/N262;1;X3Y17/N260;X3Y17/N260/VCC;1;X3Y17/VCC;;1;X3Y15/C1;X3Y15/C1/S261;1;X3Y14/S260;X3Y14/S260/VCC;1;X3Y14/VCC;;1;X3Y15/C2;X3Y15/C2/N241;1;X3Y16/N240;X3Y16/N240/VCC;1;X3Y16/VCC;;1;X1Y15/C2;X1Y15/C2/E261;1;X0Y15/E260;X0Y15/E260/VCC;1;X0Y15/VCC;;1;X1Y17/C5;X1Y17/C5/S201;1;X1Y16/S200;X1Y16/S200/VCC;1;X1Y16/VCC;;1;X1Y17/C4;X1Y17/C4/N201;1;X1Y18/N200;X1Y18/N200/VCC;1;X1Y18/VCC;;1;X1Y15/C0;X1Y15/C0/S241;1;X1Y14/S240;X1Y14/S240/VCC;1;X1Y14/VCC;;1;X2Y15/C1;X2Y15/C1/N241;1;X2Y16/N240;X2Y16/N240/VCC;1;X2Y16/VCC;;1;X0Y0/C4;X0Y0/C4/N221;1;X0Y1/N220;X0Y1/N220/VCC;1;X0Y1/VCC;;1;X4Y15/C5;X4Y15/C5/W241;1;X5Y15/W240;X5Y15/W240/VCC;1;X5Y15/VCC;;1;X1Y17/C2;X1Y17/C2/X04;1;X1Y17/X04;X1Y17/X04/VCC;1;X1Y17/VCC;;1;X2Y15/C2;X2Y15/C2/S241;1;X2Y14/S240;X2Y14/S240/VCC;1;X2Y14/VCC;;1;X4Y15/C3;X4Y15/C3/N241;1;X4Y16/N240;X4Y16/N240/VCC;1;X4Y16/VCC;;1;X3Y15/C4;X3Y15/C4/S202;1;X3Y13/S200;X3Y13/S200/VCC;1;X3Y13/VCC;;1;X4Y15/C1;X4Y15/C1/E241;1;X3Y15/E240;X3Y15/E240/VCC;1;X3Y15/VCC;;1;X4Y15/C0;X4Y15/C0/X04;1;X4Y15/X04;X4Y15/X04/VCC;1;X4Y15/VCC;;1;X2Y15/C0;X2Y15/C0/E261;1;X1Y15/E260;X1Y15/E260/VCC;1;X1Y15/VCC;;1;X2Y15/C4;X2Y15/C4/X08;1;X2Y15/X08;X2Y15/X08/VCC;1;X2Y15/VCC;;1"
+          }
+        },
+        "btn2_IBUF_I_O[5]": {
+          "hide_name": 0,
+          "bits": [ 7770 ] ,
+          "attributes": {
+            "ROUTING": "X2Y14/EW20;X2Y14/EW20/OF5;1;X1Y14/W220;X1Y14/W220/W121;1;X0Y14/E220;X0Y14/E220/E222;1;X2Y14/X01;X2Y14/X01/E222;1;X2Y14/SEL1;X2Y14/SEL1/X01;1;X2Y14/OF5;;1;X2Y14/S130;X2Y14/S130/OF5;1;X2Y15/E270;X2Y15/E270/S131;1;X3Y15/X08;X3Y15/X08/E271;1;X3Y15/SEL6;X3Y15/SEL6/X08;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn2_IBUF_I_O_LUT4_I3_F_MUX2_LUT5_I1_O": {
+          "hide_name": 0,
+          "bits": [ 7769 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/LSR1;X3Y15/LSR1/W211;1;X3Y15/W810;X3Y15/W810/E130;1;X4Y15/W210;X4Y15/W210/E818;1;X3Y15/LSR2;X3Y15/LSR2/W211;1;X3Y14/LSR2;X3Y14/LSR2/N271;1;X2Y15/LSR0;X2Y15/LSR0/X07;1;X2Y15/LSR2;X2Y15/LSR2/X07;1;X3Y15/W130;X3Y15/W130/OF6;1;X3Y15/N270;X3Y15/N270/W130;1;X3Y14/LSR0;X3Y14/LSR0/N271;1;X2Y15/X07;X2Y15/X07/W261;1;X2Y15/LSR1;X2Y15/LSR1/X07;1;X4Y15/X07;X4Y15/X07/E261;1;X4Y15/LSR0;X4Y15/LSR0/X07;1;X4Y14/LSR1;X4Y14/LSR1/N271;1;X4Y14/LSR0;X4Y14/LSR0/N271;1;X5Y15/LSR0;X5Y15/LSR0/X07;1;X1Y15/LSR2;X1Y15/LSR2/X07;1;X3Y15/W260;X3Y15/W260/OF6;1;X1Y15/X07;X1Y15/X07/W262;1;X1Y15/LSR1;X1Y15/LSR1/X07;1;X3Y15/E260;X3Y15/E260/OF6;1;X5Y15/X07;X5Y15/X07/E262;1;X5Y15/LSR2;X5Y15/LSR2/X07;1;X3Y15/E130;X3Y15/E130/OF6;1;X4Y15/N270;X4Y15/N270/E131;1;X4Y14/LSR2;X4Y14/LSR2/N271;1;X3Y15/OF6;;1;X3Y15/SN20;X3Y15/SN20/OF6;1;X3Y14/W260;X3Y14/W260/N121;1;X1Y14/X07;X1Y14/X07/W262;1;X1Y14/LSR0;X1Y14/LSR0/X07;1"
+          }
+        },
+        "btn2_IBUF_I_O_LUT4_I3_F_MUX2_LUT5_I1_I0": {
+          "hide_name": 0,
+          "bits": [ 7768 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/F6;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "btn2_IBUF_I_O_LUT4_I3_F": {
+          "hide_name": 0,
+          "bits": [ 7766 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/F7;;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "step_timer.ticks[18]": {
+          "hide_name": 0,
+          "bits": [ 7764 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/B1;X4Y15/B1/Q1;1;X4Y15/Q1;;1;X4Y15/W100;X4Y15/W100/Q1;1;X3Y15/N200;X3Y15/N200/W101;1;X3Y14/D3;X3Y14/D3/N201;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[17]": {
+          "hide_name": 0,
+          "bits": [ 7763 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/X05;X4Y15/X05/Q0;1;X4Y15/B0;X4Y15/B0/X05;1;X4Y15/Q0;;1;X4Y15/SN20;X4Y15/SN20/Q0;1;X4Y14/W260;X4Y14/W260/N121;1;X3Y14/C3;X3Y14/C3/W261;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[16]": {
+          "hide_name": 0,
+          "bits": [ 7762 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/E250;X3Y15/E250/Q5;1;X3Y15/B5;X3Y15/B5/E250;1;X3Y15/Q5;;1;X3Y15/N250;X3Y15/N250/Q5;1;X3Y14/X04;X3Y14/X04/N251;1;X3Y14/B3;X3Y14/B3/X04;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[15]": {
+          "hide_name": 0,
+          "bits": [ 7761 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/W100;X3Y15/W100/Q4;1;X3Y15/B4;X3Y15/B4/W100;1;X3Y15/Q4;;1;X3Y15/SN10;X3Y15/SN10/Q4;1;X3Y14/A3;X3Y14/A3/N111;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "btn2_IBUF_I_O[2]": {
+          "hide_name": 0,
+          "bits": [ 7760 ] ,
+          "attributes": {
+            "ROUTING": "X3Y14/W100;X3Y14/W100/F3;1;X2Y14/C1;X2Y14/C1/W101;1;X3Y14/F3;;1;X3Y14/SN20;X3Y14/SN20/F3;1;X3Y15/B7;X3Y15/B7/S121;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks[14]": {
+          "hide_name": 0,
+          "bits": [ 7758 ] ,
+          "attributes": {
+            "ROUTING": "X3Y15/N230;X3Y15/N230/Q3;1;X3Y14/X08;X3Y14/X08/N231;1;X3Y14/D2;X3Y14/D2/X08;1;X3Y15/Q3;;1;X3Y15/B3;X3Y15/B3/Q3;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[13]": {
+          "hide_name": 0,
+          "bits": [ 7757 ] ,
+          "attributes": {
+            "ROUTING": "X3Y14/E130;X3Y14/E130/Q5;1;X3Y14/C2;X3Y14/C2/E130;1;X3Y14/Q5;;1;X3Y14/SN10;X3Y14/SN10/Q5;1;X3Y15/B2;X3Y15/B2/S111;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[12]": {
+          "hide_name": 0,
+          "bits": [ 7756 ] ,
+          "attributes": {
+            "ROUTING": "X3Y14/X03;X3Y14/X03/Q4;1;X3Y14/B2;X3Y14/B2/X03;1;X3Y14/Q4;;1;X3Y14/S240;X3Y14/S240/Q4;1;X3Y15/X05;X3Y15/X05/S241;1;X3Y15/B1;X3Y15/B1/X05;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[11]": {
+          "hide_name": 0,
+          "bits": [ 7755 ] ,
+          "attributes": {
+            "ROUTING": "X3Y14/N210;X3Y14/N210/Q1;1;X3Y14/A2;X3Y14/A2/N210;1;X3Y14/Q1;;1;X3Y14/S210;X3Y14/S210/Q1;1;X3Y15/B0;X3Y15/B0/S211;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "btn2_IBUF_I_O[3]": {
+          "hide_name": 0,
+          "bits": [ 7754 ] ,
+          "attributes": {
+            "ROUTING": "X3Y14/EW20;X3Y14/EW20/F2;1;X2Y14/D1;X2Y14/D1/W121;1;X3Y14/F2;;1;X3Y14/S130;X3Y14/S130/F2;1;X3Y15/C7;X3Y15/C7/S131;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks[22]": {
+          "hide_name": 0,
+          "bits": [ 7752 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/W260;X4Y15/W260/S121;1;X4Y15/D7;X4Y15/D7/W260;1;X4Y14/Q3;;1;X4Y14/SN20;X4Y14/SN20/Q3;1;X4Y15/B5;X4Y15/B5/S121;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[21]": {
+          "hide_name": 0,
+          "bits": [ 7751 ] ,
+          "attributes": {
+            "ROUTING": "X4Y14/S130;X4Y14/S130/Q5;1;X4Y15/C7;X4Y15/C7/S131;1;X4Y14/Q5;;1;X4Y14/S250;X4Y14/S250/Q5;1;X4Y15/B4;X4Y15/B4/S251;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[20]": {
+          "hide_name": 0,
+          "bits": [ 7750 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/B7;X4Y15/B7/W111;1;X5Y15/Q4;;1;X5Y15/EW10;X5Y15/EW10/Q4;1;X4Y15/B3;X4Y15/B3/W111;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[19]": {
+          "hide_name": 0,
+          "bits": [ 7749 ] ,
+          "attributes": {
+            "ROUTING": "X4Y14/S100;X4Y14/S100/Q0;1;X4Y15/A7;X4Y15/A7/S101;1;X4Y14/Q0;;1;X4Y14/SN10;X4Y14/SN10/Q0;1;X4Y15/B2;X4Y15/B2/S111;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "btn2_IBUF_I_O[4]": {
+          "hide_name": 0,
+          "bits": [ 7748 ] ,
+          "attributes": {
+            "ROUTING": "X4Y15/EW20;X4Y15/EW20/F7;1;X3Y15/D7;X3Y15/D7/W121;1;X2Y14/SEL2;X2Y14/SEL2/X08;1;X4Y15/F7;;1;X4Y15/N130;X4Y15/N130/F7;1;X4Y14/W270;X4Y14/W270/N131;1;X2Y14/X08;X2Y14/X08/W272;1;X2Y14/SEL0;X2Y14/SEL0/X08;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "step_timer.ticks[24]": {
+          "hide_name": 0,
+          "bits": [ 7746 ] ,
+          "attributes": {
+            "ROUTING": "X5Y15/B1;X5Y15/B1/Q1;1;X5Y15/Q1;;1;X5Y15/S130;X5Y15/S130/Q1;1;X5Y15/B2;X5Y15/B2/S130;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "step_timer.ticks[23]": {
+          "hide_name": 0,
+          "bits": [ 7745 ] ,
+          "attributes": {
+            "ROUTING": "X5Y15/W250;X5Y15/W250/Q5;1;X5Y15/B0;X5Y15/B0/W250;1;X5Y15/Q5;;1;X5Y15/N130;X5Y15/N130/Q5;1;X5Y15/A2;X5Y15/A2/N130;1",
+            "src": "timer.v:8.12-8.17",
+            "hdlname": "step_timer ticks"
+          }
+        },
+        "btn2_IBUF_I_O[1]": {
+          "hide_name": 0,
+          "bits": [ 7744 ] ,
+          "attributes": {
+            "ROUTING": "X5Y15/W220;X5Y15/W220/F2;1;X3Y15/X01;X3Y15/X01/W222;1;X3Y15/A7;X3Y15/A7/X01;1;X5Y15/F2;;1;X5Y15/W810;X5Y15/W810/F2;1;X2Y15/N210;X2Y15/N210/E818;1;X2Y14/B1;X2Y14/B1/N211;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn2_IBUF_I_O[0]": {
+          "hide_name": 0,
+          "bits": [ 7742 ] ,
+          "attributes": {
+            "ROUTING": "X1Y0/F6;;1;X1Y0/S830;X1Y0/S830/F6;1;X1Y8/S830;X1Y8/S830/S838;1;X1Y16/N250;X1Y16/N250/S838;1;X1Y14/E250;X1Y14/E250/N252;1;X2Y14/A1;X2Y14/A1/E251;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn2": {
+          "hide_name": 0,
+          "bits": [ 7731 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "count.v:5.16-5.20"
+          }
+        },
+        "btn1_IBUF_I_O_LUT1_I0_F": {
+          "hide_name": 0,
+          "bits": [ 7739 ] ,
+          "attributes": {
+            "ROUTING": "X2Y16/LSR2;X2Y16/LSR2/E271;1;X1Y14/LSR1;X1Y14/LSR1/S271;1;X2Y16/LSR1;X2Y16/LSR1/E271;1;X1Y16/E270;X1Y16/E270/S271;1;X2Y16/LSR0;X2Y16/LSR0/E271;1;X1Y11/F7;;1;X1Y11/S270;X1Y11/S270/F7;1;X1Y13/S270;X1Y13/S270/S272;1;X1Y15/S270;X1Y15/S270/S272;1;X1Y16/LSR1;X1Y16/LSR1/S271;1"
+          }
+        },
+        "btn1_IBUF_I_O": {
+          "hide_name": 0,
+          "bits": [ 7736 ] ,
+          "attributes": {
+            "ROUTING": "X0Y4/F6;;1;X0Y4/S830;X0Y4/S830/F6;1;X0Y12/N130;X0Y12/N130/S838;1;X0Y11/W270;X0Y11/W270/N131;1;X1Y11/A7;X1Y11/A7/E272;1",
+            "src": "/home/viren/Downloads/Software/tang_nano_9k/oss-cad-suite/lib/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "single_bit_vector": "00000000000000000000000000000001",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "btn1": {
+          "hide_name": 0,
+          "bits": [ 7730 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "count.v:4.16-4.20"
+          }
+        }
+      }
+    }
+  }
+}
